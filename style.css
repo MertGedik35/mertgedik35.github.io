@@ -64,3 +64,25 @@ body{background:radial-gradient(ellipse at 85% 8%,#162337 0,transparent 36rem),v
 .site-footer{padding:32px 0}
 @media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:24px;padding:36px 0 56px}.hero h1{font-size:clamp(52px,13vw,78px)}.hero .scene{height:260px;border-radius:22px}.hero-foot{font-size:9px}.section{padding:48px 0}.hub-card{min-height:230px}.hub-grid{grid-template-columns:1fr}.site-header{min-height:68px}.project{min-height:300px}}
 @media(prefers-reduced-motion:reduce){.hub-card:hover{transform:none}}
+
+/* V4 product surfaces: editorial discovery, focused workspaces. */
+#radar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.radar-section{margin:0;padding:24px;border:1px solid var(--line);border-radius:18px;min-width:0;background:linear-gradient(155deg,#17212e,#11151e 55%)}
+.radar-section h2{font-size:22px;line-height:1.25;letter-spacing:-.025em}
+.radar-meta{font-size:12px;line-height:1.5;color:var(--muted)}
+.radar-item{display:flex;flex-direction:column;gap:6px;padding:15px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;transition:background .2s}
+.radar-item:hover{background:#202c3b;border-radius:8px}
+.radar-item strong{font-size:16px;line-height:1.4}
+.radar-item span{font-size:13px;line-height:1.5;color:var(--muted)}
+.radar-toolbar{border:1px solid var(--line);border-radius:18px;padding:20px}
+.tool-index{border:1px solid var(--line);border-radius:18px;padding:18px}
+.tool-index a{border-radius:8px;padding:10px;display:flex;justify-content:space-between;gap:8px}
+.tool-index a:hover,.tool-index a[aria-current=true]{background:#243344;color:var(--accent)}
+.tool-workspace .lab,.compare-form,#compare-result{border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px);background:linear-gradient(145deg,#171f2c,#11151e)}
+.tool-workspace .lab h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.04em}
+.lab textarea,.lab input,.radar-toolbar input,.radar-toolbar select{background:#0b1018;border:1px solid #3a4557;border-radius:10px;padding:12px;color:var(--fg)}
+.lab pre,.lab output{overflow-wrap:anywhere;max-width:100%}
+.compare-form{max-width:none}
+.compare-inputs>div{min-width:0}
+#compare-result{overflow-x:auto}
+@media(max-width:760px){#radar-grid{grid-template-columns:1fr;gap:14px}.radar-section{padding:18px}.tool-index{padding:12px}.tool-index a{padding:8px}.radar-toolbar{padding:14px}}
