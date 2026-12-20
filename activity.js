@@ -7,12 +7,12 @@ function render(){
  const tr=document.documentElement.lang==='tr';document.querySelector('#activity-title').textContent=tr?'Açık kaynak hareket halinde.':'Open source in motion.';
  grid.replaceChildren();
  for(const [name,id] of projects){
- const record=records.get(name);if(!record)continue;
+ const record=records.get(name);if(!record){document.getElementById(id).textContent=tr?'Depoyu görüntüle →':'View repository →';continue;}
  const {data,release,pulls}=record;
- document.getElementById(id).textContent=data.stargazers_count+(tr?' yıldız · ':' stars · ')+data.forks_count+' fork →';
+ document.getElementById(id).textContent=data.stargazers_count+(tr?' yıldız · ':' stars · ')+data.forks_count+(tr?' çatallama →':' forks →');
  const card=document.createElement('article');card.className='activity-card';
  const title=document.createElement('h3');title.textContent=name;card.append(title);
- const metrics=document.createElement('p');metrics.textContent=data.stargazers_count+(tr?' yıldız · ':' stars · ')+data.forks_count+' forks';card.append(metrics);
+ const metrics=document.createElement('p');metrics.textContent=data.stargazers_count+(tr?' yıldız · ':' stars · ')+data.forks_count+(tr?' çatallama':' forks');card.append(metrics);
  const label=document.createElement('p');label.textContent=tr?'Son sürüm: ':'Latest release: ';
  if(release){const link=document.createElement('a');link.href='https://github.com/MertGedik35/'+name+'/releases';link.textContent=release.tag_name;label.append(link);}else label.append('—');card.append(label);
  const heading=document.createElement('p');heading.textContent=tr?'Yakın tarihli topluluk katkıları':'Recent community contributions';card.append(heading);
