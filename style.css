@@ -86,3 +86,6 @@ body{background:radial-gradient(ellipse at 85% 8%,#162337 0,transparent 36rem),v
 .compare-inputs>div{min-width:0}
 #compare-result{overflow-x:auto}
 @media(max-width:760px){#radar-grid{grid-template-columns:1fr;gap:14px}.radar-section{padding:18px}.tool-index{padding:12px}.tool-index a{padding:8px}.radar-toolbar{padding:14px}}
+
+/* Focused workspace and wordmark */
+.site-header .brand{font-size:clamp(19px,2.3vw,28px);letter-spacing:-.055em;white-space:nowrap}.tool-workspace .lab[hidden]{display:none!important}.tool-workspace .lab{min-height:340px}.tool-index a[aria-current=true]{border-left:3px solid var(--accent)}.tool-workspace textarea{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.tool-workspace pre{white-space:pre-wrap}.tool-workspace .lab h2{margin-top:0}@media(max-width:760px){.site-header .brand{font-size:20px}.tool-workspace .lab{min-height:0}}
