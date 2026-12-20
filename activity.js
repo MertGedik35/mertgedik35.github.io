@@ -1,0 +1,2 @@
+const projects=[['awesome-agent-skills','skills-metrics'],['awesome-python-ecosystem','python-metrics']];
+for(const [name,id] of projects){fetch('https://api.github.com/repos/MertGedik35/'+name,{credentials:'omit'}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()}).then(d=>{if(d.private!==false||d.visibility!=='public'||d.full_name!=='MertGedik35/'+name)return;document.getElementById(id).textContent=d.stargazers_count+' stars · '+d.forks_count+' forks →';}).catch(()=>{});}
