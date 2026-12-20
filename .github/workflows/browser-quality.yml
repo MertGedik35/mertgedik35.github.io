@@ -16,9 +16,14 @@ jobs:
           persist-credentials: false
       - name: Install browser test tooling
         run: |
-          npm install --no-save --package-lock=false @playwright/test@1.51.1
+          npm install --no-save --package-lock=false @playwright/test@1.51.1 @axe-core/playwright@4.10.2 lighthouse@12.4.0
           npx playwright install --with-deps chromium
       - name: Browser smoke tests
         run: |
           python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/site.log 2>&1 &
           npx playwright test tests/browser.spec.cjs --workers=1
+      - name: Lighthouse local audit
+        run: |
+          python3 -m http.server 8001 --bind 127.0.0.1 >/tmp/lighthouse-site.log 2>&1 &
+          CHROME_PATH="$(node -e "console.log(require('playwright').chromium.executablePath())")" npx lighthouse http://127.0.0.1:8001/ --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=/tmp/lighthouse.json --quiet
+          node -e "const r=require('/tmp/lighthouse.json'); for(const [k,v] of Object.entries(r.categories)) console.log(k,Math.round(v.score*100))"
