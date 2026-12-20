@@ -28,3 +28,73 @@ button:disabled{opacity:.55;cursor:wait}textarea{resize:vertical}button,input,se
 /* Visual review: keep discovery and tools above the fold. */
 @media(min-width:761px){.hero h1{font-size:clamp(68px,7.2vw,108px)}.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.hero .intro{max-width:510px}.page-main{padding-top:44px}.compare-form{max-width:900px}}
 @media(max-width:760px){.hero{padding-top:32px;padding-bottom:52px}.hero h1{font-size:clamp(48px,12vw,76px)}.hero .scene{height:210px}.hero .hero-foot{bottom:10px}.page-main{padding-top:24px}.page-main h1{margin:16px 0}.page-main .intro{font-size:16px}.tool-layout{gap:16px;margin-top:20px}.tool-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.tool-index h2{grid-column:1/-1;margin:0 0 6px}.tool-index a{font-size:13px;min-width:0;overflow-wrap:anywhere}.radar-toolbar{padding:14px;gap:10px}.page-main>.cta{margin-top:14px}.radar-section h2{font-size:20px}}
+
+/* V4 candidate — editorial technology studio */
+:root{--bg:#101113;--fg:#f1f0e9;--muted:#a4a6a8;--accent:#c8fa75;--line:#303236;--surface:#17191b;--radius:18px;--control-radius:10px}
+body{background:radial-gradient(ellipse at 85% 8%,#20271a 0,transparent 36rem),var(--bg)}
+.shell{width:min(1280px,92%)}
+.site-header{min-height:84px;border-bottom:1px solid var(--line)}
+.brand{font-size:32px;letter-spacing:-.09em}
+.site-header nav{gap:clamp(12px,2vw,28px)}
+.hero{min-height:620px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.hero h1{font-size:clamp(68px,8vw,116px);letter-spacing:-.075em;line-height:.96}
+.hero h1 em{font-family:inherit;font-style:normal;font-weight:650;color:var(--accent)}
+.hero .eyebrow{color:var(--accent)}
+.hero .scene{height:490px;border:1px solid #303236;border-radius:32px;background:radial-gradient(ellipse at 50% 45%,#303b24 0,#171b14 48%,#101113 80%);overflow:hidden}
+.scene-label{bottom:18px;right:20px}
+.orb{inset:19%;background:radial-gradient(ellipse at 35% 30%,#718b46,#303b24 40%,#171b14 72%);border-color:#8aa65c;box-shadow:0 0 70px #c8fa7522,inset 0 0 40px #c8fa7522}
+.hero .primary-action{padding:15px 20px}
+.hero .secondary-action{padding:15px 20px;background:#17191b}
+.section{padding:76px 0}
+.section h2{max-width:850px;font-size:clamp(36px,5.5vw,72px)}
+.hub-grid{gap:16px;background:transparent;border:0;overflow:visible}
+.hub-card{position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);min-height:280px;padding:26px;background:linear-gradient(150deg,#252d1d,#17191b 65%);transition:transform .25s,border-color .25s}
+.hub-card:nth-child(2){background:linear-gradient(150deg,#252729,#17191b 65%)}
+.hub-card:nth-child(3){background:linear-gradient(150deg,#20271a,#17191b 65%)}
+.hub-card:before{content:"";display:block;width:64px;height:64px;border:1px solid #c8fa7577;border-radius:50%;background:repeating-radial-gradient(circle,#c8fa7522 0 1px,transparent 2px 9px);margin-bottom:18px}
+.hub-card:nth-child(2):before{border-radius:12px;transform:rotate(-8deg);background:repeating-linear-gradient(45deg,#c8fa7522 0 1px,transparent 2px 9px)}
+.hub-card:nth-child(3):before{border-radius:12px;background:linear-gradient(90deg,transparent 45%,#c8fa7577 45% 55%,transparent 55%),repeating-linear-gradient(0deg,#c8fa7522 0 1px,transparent 2px 12px)}
+.hub-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.project{background:linear-gradient(145deg,#20271a,#101113);min-height:360px}
+.project:hover{background:#252d1d}
+.glyph{height:150px}
+.page-main h1{font-size:clamp(42px,6vw,86px)}
+.radar-toolbar,.radar-section,.page-main .lab,.tool-index,.activity-card{background:var(--surface)}
+.radar-item{padding:18px 0}
+.site-footer{padding:32px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:24px;padding:36px 0 56px}.hero h1{font-size:clamp(52px,13vw,78px)}.hero .scene{height:260px;border-radius:22px}.hero-foot{font-size:9px}.section{padding:48px 0}.hub-card{min-height:230px}.hub-grid{grid-template-columns:1fr}.site-header{min-height:68px}.project{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.hub-card:hover{transform:none}}
+
+/* V4 product surfaces: editorial discovery, focused workspaces. */
+#radar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.radar-section{margin:0;padding:24px;border:1px solid var(--line);border-radius:18px;min-width:0;background:linear-gradient(155deg,#20271a,#17191b 55%)}
+.radar-section h2{font-size:22px;line-height:1.25;letter-spacing:-.025em}
+.radar-meta{font-size:12px;line-height:1.5;color:var(--muted)}
+.radar-item{display:flex;flex-direction:column;gap:6px;padding:15px 8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;transition:background .2s}
+.radar-item:hover{background:#252729;border-radius:8px}
+.radar-item strong{font-size:16px;line-height:1.4}
+.radar-item span{font-size:13px;line-height:1.5;color:var(--muted)}
+.radar-toolbar{border:1px solid var(--line);border-radius:18px;padding:20px}
+.tool-index{border:1px solid var(--line);border-radius:18px;padding:18px}
+.tool-index a{border-radius:8px;padding:10px;display:flex;justify-content:space-between;gap:8px}
+.tool-index a:hover,.tool-index a[aria-current=true]{background:#303b24;color:var(--accent)}
+.tool-workspace .lab,.compare-form,#compare-result{border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px);background:linear-gradient(145deg,#202322,#17191b)}
+.tool-workspace .lab h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.04em}
+.lab textarea,.lab input,.radar-toolbar input,.radar-toolbar select{background:#101113;border:1px solid #40443b;border-radius:10px;padding:12px;color:var(--fg)}
+.lab pre,.lab output{overflow-wrap:anywhere;max-width:100%}
+.compare-form{max-width:none}
+.compare-inputs>div{min-width:0}
+#compare-result{overflow-x:auto}
+@media(max-width:760px){#radar-grid{grid-template-columns:1fr;gap:14px}.radar-section{padding:18px}.tool-index{padding:12px}.tool-index a{padding:8px}.radar-toolbar{padding:14px}}
+
+/* Focused workspace and wordmark */
+.site-header .brand{font-size:clamp(19px,2.3vw,28px);letter-spacing:-.055em;white-space:nowrap}.tool-workspace .lab[hidden]{display:none!important}.tool-workspace .lab{min-height:340px}.tool-index a[aria-current=true]{border-left:3px solid var(--accent)}.tool-workspace textarea{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.tool-workspace pre{white-space:pre-wrap}.tool-workspace .lab h2{margin-top:0}@media(max-width:760px){.site-header .brand{font-size:20px}.tool-workspace .lab{min-height:0}}
+
+/* Editorial discovery hierarchy */
+.radar-heading{display:flex;align-items:center;gap:16px;margin-bottom:12px}.radar-index{display:grid;place-items:center;flex:0 0 48px;height:48px;border-radius:14px;border:1px solid #4b583a;background:#303b24;color:#c8fa75;font-size:18px;font-weight:650;font-variant-numeric:tabular-nums}.radar-heading h2{margin:0;font-size:25px}.radar-heading p{margin:5px 0 0;font-size:12px;color:var(--muted)}.radar-section[data-category=models] .radar-index,.radar-section[data-category=agents] .radar-index{background:#252729;border-color:#50534d;color:#f1f0e9}.radar-section[data-category=research] .radar-index,.radar-section[data-category=opportunities] .radar-index{background:#252d1d;border-color:#4b583a}.radar-section .radar-item{display:grid;grid-template-columns:minmax(0,1fr) 22px;align-items:center;gap:10px}.radar-item-copy{display:flex;flex-direction:column;gap:6px;min-width:0}.radar-item .radar-arrow{font-size:18px;color:var(--accent);text-align:right}.radar-section .radar-item:first-of-type{background:#20271a;border:1px solid #40483a;border-radius:12px;padding:16px;margin:12px 0 4px}.radar-section .radar-item:first-of-type strong{font-size:19px}.radar-section .radar-item:last-child{border-bottom:0}.radar-meta{border-bottom:1px solid var(--line);padding-bottom:12px}.radar-heading>div{min-width:0}@media(max-width:760px){.radar-heading h2{font-size:22px}.radar-index{flex-basis:40px;height:40px}.radar-section .radar-item:first-of-type strong{font-size:17px}}
+
+/* Repository comparison dashboard */
+.repository-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:24px}.repository-card{min-width:0;border:1px solid #40483a;border-radius:16px;padding:22px;background:#20271a}.repository-card:nth-child(2){background:#252729;border-color:#50534d}.repository-card h2{font-size:clamp(19px,2.5vw,30px);overflow-wrap:anywhere;margin:8px 0 20px}.repository-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.repository-metrics div{display:flex;flex-direction:column;gap:6px}.repository-metrics span{font-size:13px;color:var(--muted)}.repository-metrics strong{font-size:clamp(20px,3vw,36px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.comparison-chart{padding:20px;border:1px solid var(--line);border-radius:16px;margin-bottom:24px}.comparison-chart h2{font-size:23px;margin-top:0}.comparison-group h3{font-size:15px;margin:18px 0 10px}.comparison-bar-row{display:grid;grid-template-columns:20px minmax(0,1fr) minmax(55px,auto);align-items:center;gap:12px;margin:8px 0;font-size:13px;font-variant-numeric:tabular-nums}.comparison-track{height:12px;background:#303236;border-radius:6px;overflow:hidden}.comparison-fill{height:100%;background:#c8fa75;border-radius:6px}.comparison-bar-row:last-child .comparison-fill{background:#a4a6a8}.compare-table{width:100%;font-size:14px;overflow-wrap:anywhere}.compare-table th,.compare-table td{padding:12px 8px}@media(max-width:760px){.repository-cards{grid-template-columns:1fr}.repository-card,.comparison-chart{padding:16px}.compare-table{font-size:12px}}
+
+/* Compact discovery overview; full results remain accessible through expansion or filters. */
+.radar-item[hidden]{display:none!important}.radar-expand{display:block;width:100%;margin-top:12px;padding:12px;border:1px solid #4b583a;border-radius:10px;background:#20271a;color:#c8fa75;font:inherit;font-size:14px;cursor:pointer}.radar-expand:hover{background:#303b24}.site-header nav a{font-size:14px}.radar-meta{font-size:13px}@media(max-width:760px){.hero{min-height:0;padding-top:28px;padding-bottom:40px}.hero .scene{height:230px}.hub-card{min-height:190px}.site-header nav a{font-size:16px}}

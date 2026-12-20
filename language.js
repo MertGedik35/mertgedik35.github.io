@@ -8,8 +8,11 @@ const pagePairs={
  'compare.html':[['h1','Compare <em>repositories.</em>','Depoları <em>karşılaştır.</em>'],['.intro','Compare public metadata, not code quality. GitHub anonymous API limits apply.','Kod kalitesini değil, herkese açık verileri karşılaştırın. GitHub API sınırları geçerlidir.'],['label[for=repo-a]','First repository (owner/name)','İlk depo (sahip/ad)'],['label[for=repo-b]','Second repository (owner/name)','İkinci depo (sahip/ad)'],['#compare button','Compare repositories','Depoları karşılaştır']]
 };
 translations.push(...(pagePairs[location.pathname.split('/').pop()]||[]),['.menu-toggle','Menu','Menü']);
+// Preserve authored English markup rather than replacing it with stale translation defaults.
+const localized=new Map();
+for(const [selector,,tr] of translations){for(const el of document.querySelectorAll(selector)){if(!localized.has(el))localized.set(el,{en:el.innerHTML,tr});}}
 const originalTitle=document.title;
 const button=document.querySelector('#language-toggle');
 let language='en';try{if(localStorage.getItem('site-language')==='tr')language='tr'}catch{}
-function apply(){document.documentElement.lang=language;for(const [selector,en,tr] of translations){const el=document.querySelector(selector);if(el)el.innerHTML=language==='tr'?tr:en;}button.textContent=language==='tr'?'EN':'TR';button.setAttribute('aria-label',language==='tr'?'Switch to English':'Türkçeye geç');document.title=home&&language==='tr'?'Mert Gedik — Girişimci':originalTitle;}
+function apply(){document.documentElement.lang=language;for(const [el,{en,tr}] of localized){el.innerHTML=language==='tr'?tr:en;}button.textContent=language==='tr'?'EN':'TR';button.setAttribute('aria-label',language==='tr'?'Switch to English':'Türkçeye geç');document.title=home&&language==='tr'?'Mert Gedik — Girişimci':originalTitle;}
 button.addEventListener('click',()=>{language=language==='en'?'tr':'en';try{localStorage.setItem('site-language',language)}catch{}apply();});apply();

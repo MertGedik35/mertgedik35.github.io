@@ -11,7 +11,7 @@ FOOTER = '<footer class="shell site-footer"><span>© Mert Gedik</span><div><a hr
 def header(page):
     links = "".join('<a href="'+url+'"'+(' aria-current="page"' if url=="./"+page else '')+'>'+label+'</a>' for url,label in LINKS)
     language = '<button type="button" id="language-toggle" aria-label="Türkçeye geç">TR</button>'
-    return '<header class="shell site-header"><a class="brand" href="./" aria-label="Mert Gedik home">MG<span>.</span></a><nav aria-label="Main navigation" id="site-nav">'+links+'</nav>'+language+'<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button></header>'
+    return '<header class="shell site-header"><a class="brand" href="./" aria-label="Mert Gedik home">Mert Gedik<span>.</span></a><nav aria-label="Main navigation" id="site-nav">'+links+'</nav>'+language+'<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button></header>'
 
 def synchronize(page, source):
     for tag, replacement in (("header",header(page)),("footer",FOOTER)):
