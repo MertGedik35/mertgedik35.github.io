@@ -4,10 +4,14 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   await page.setViewportSize(viewport);
   await page.route('https://api.github.com/**',route=>route.fulfill({status:503,body:'Unavailable'}));
   await page.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
-  await expect(page.locator('h1')).toContainText('Ideas into');
+  await expect(page.locator('h1')).toContainText('Think simply.');
+  await expect(page.locator('h1')).toContainText('Build boldly.');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
   await page.locator('#language-toggle').click();
   await expect(page.locator('html')).toHaveAttribute('lang','tr');
-  await expect(page.locator('h1')).toContainText('Fikirden');
+  await expect(page.locator('h1')).toContainText('Yalın düşün.');
+  await expect(page.locator('h1')).toContainText('Cesurca üret.');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
   await page.reload({waitUntil:'domcontentloaded'});
   await expect(page.locator('html')).toHaveAttribute('lang','tr');
   await page.locator('#language-toggle').click();
