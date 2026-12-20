@@ -98,3 +98,6 @@ body{background:radial-gradient(ellipse at 85% 8%,#20271a 0,transparent 36rem),v
 
 /* Compact discovery overview; full results remain accessible through expansion or filters. */
 .radar-item[hidden]{display:none!important}.radar-expand{display:block;width:100%;margin-top:12px;padding:12px;border:1px solid #4b583a;border-radius:10px;background:#20271a;color:#c8fa75;font:inherit;font-size:14px;cursor:pointer}.radar-expand:hover{background:#303b24}.site-header nav a{font-size:14px}.radar-meta{font-size:13px}@media(max-width:760px){.hero{min-height:0;padding-top:28px;padding-bottom:40px}.hero .scene{height:230px}.hub-card{min-height:190px}.site-header nav a{font-size:16px}}
+
+/* Three-line personal manifesto: keep both languages readable at narrow widths. */
+.hero-copy{min-width:0}.hero h1{font-size:clamp(36px,4.7vw,72px);line-height:1.06;letter-spacing:-.055em;overflow-wrap:normal}html[lang=tr] .hero h1{font-size:clamp(30px,3.8vw,60px)}@media(max-width:760px){.hero h1{font-size:clamp(32px,9vw,64px)}html[lang=tr] .hero h1{font-size:clamp(27px,7vw,52px)}}
