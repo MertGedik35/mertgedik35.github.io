@@ -1,5 +1,5 @@
 """Collect public discovery metadata; retain last successful snapshot per source."""
-import json, os, tempfile
+import json, os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -21,7 +21,7 @@ def item(title, url, detail):
 def github():
     since = (datetime.now(timezone.utc)-timedelta(days=7)).date().isoformat()
     data = get("https://api.github.com/search/repositories?"+urlencode({"q":"is:public created:>="+since,"sort":"stars","order":"desc","per_page":12}), True)
-    return [item(x["full_name"], x["html_url"], str(x["stargazers_count"])+" stars · "+(x.get("language") or "Other")) for x in data["items"] if x.get("private") is False and x.get("visibility")=="public" and x["html_url"].startswith("https://github.com/")]
+    return [dict(item(x["full_name"], x["html_url"], str(x["stargazers_count"])+" stars · "+(x.get("language") or "Other")), stars=int(x["stargazers_count"])) for x in data["items"] if x.get("private") is False and x.get("visibility")=="public" and x["html_url"].startswith("https://github.com/")]
 def hackernews():
     data = get("https://hn.algolia.com/api/v1/search?"+urlencode({"tags":"front_page","hitsPerPage":12}))
     return [item(x["title"], "https://news.ycombinator.com/item?id="+str(int(x["objectID"])), str(x.get("points") or 0)+" points") for x in data["hits"] if x.get("title")]
@@ -42,7 +42,26 @@ def main():
             print(key, "refresh failed:", type(exc).__name__)
     if not success: raise SystemExit("All sources failed; retaining snapshot")
     OUT.parent.mkdir(exist_ok=True)
+    history = old.get("history", {})
+    now = datetime.now(timezone.utc)
+    cutoff = (now-timedelta(days=30)).isoformat()
+    if sources.get("github",{}).get("updated","") >= (now-timedelta(minutes=5)).isoformat():
+        for entry in sources["github"]["items"]:
+            if "stars" not in entry: continue
+            samples = history.setdefault(entry["url"], [])
+            samples.append({"at":sources["github"]["updated"],"stars":entry["stars"]})
+    history = {url:[s for s in samples if s["at"]>=cutoff][-124:] for url,samples in history.items()}
+    history = {url:samples for url,samples in history.items() if samples}
+    for entry in sources.get("github",{}).get("items",[]):
+        entry.pop("growth_24h",None)
+        samples = history.get(entry["url"],[])
+        if "stars" not in entry or not samples: continue
+        latest = datetime.fromisoformat(samples[-1]["at"])
+        candidates = [s for s in samples[:-1] if 21 <= (latest-datetime.fromisoformat(s["at"])).total_seconds()/3600 <= 27]
+        if candidates:
+            baseline = min(candidates,key=lambda s:abs((latest-datetime.fromisoformat(s["at"])).total_seconds()-86400))
+            entry["growth_24h"] = entry["stars"]-baseline["stars"]
     tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"sources":sources},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.write_text(json.dumps({"sources":sources,"history":history},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(OUT)
 if __name__ == "__main__": main()
