@@ -1,13 +1,13 @@
 {
   "sources": {
     "github": {
-      "updated": "2026-12-20T12:05:17.714353+00:00",
+      "updated": "2026-12-20T12:05:54.092742+00:00",
       "items": [
         {
           "title": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
-          "detail": "35032 stars · Python",
-          "stars": 35032
+          "detail": "35033 stars · Python",
+          "stars": 35033
         },
         {
           "title": "anthropics/rattle",
@@ -18,8 +18,8 @@
         {
           "title": "the-shop/mitnc",
           "url": "https://github.com/the-shop/mitnc",
-          "detail": "7064 stars · Other",
-          "stars": 7064
+          "detail": "7066 stars · Other",
+          "stars": 7066
         },
         {
           "title": "jonathanmuller/NoModem",
@@ -54,8 +54,8 @@
         {
           "title": "Bndrwe/bob",
           "url": "https://github.com/Bndrwe/bob",
-          "detail": "1944 stars · Python",
-          "stars": 1944
+          "detail": "1946 stars · Python",
+          "stars": 1946
         },
         {
           "title": "nexu-io/opentv",
@@ -66,8 +66,8 @@
         {
           "title": "emberian/swarmholler",
           "url": "https://github.com/emberian/swarmholler",
-          "detail": "1670 stars · Python",
-          "stars": 1670
+          "detail": "1671 stars · Python",
+          "stars": 1671
         },
         {
           "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
@@ -78,7 +78,7 @@
       ]
     },
     "news": {
-      "updated": "2026-12-20T12:05:19.310585+00:00",
+      "updated": "2026-12-20T12:05:54.356837+00:00",
       "items": [
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -143,7 +143,7 @@
       ]
     },
     "models": {
-      "updated": "2026-12-20T12:05:19.354721+00:00",
+      "updated": "2026-12-20T12:05:54.453508+00:00",
       "items": [
         {
           "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -206,6 +206,71 @@
           "detail": "image-text-to-text"
         }
       ]
+    },
+    "research": {
+      "updated": "2026-12-20T12:05:54.610916+00:00",
+      "items": [
+        {
+          "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+          "url": "https://arxiv.org/abs/2612.29447v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+          "url": "https://arxiv.org/abs/2612.29444v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Joint Discrete Diffusion",
+          "url": "https://arxiv.org/abs/2612.29437v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+          "url": "https://arxiv.org/abs/2612.29435v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Hybrid Analytic Differentiability for Physics Simulation",
+          "url": "https://arxiv.org/abs/2612.29429v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+          "url": "https://arxiv.org/abs/2612.29424v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+          "url": "https://arxiv.org/abs/2612.29421v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Executable annotations of SAE features",
+          "url": "https://arxiv.org/abs/2612.29416v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+          "url": "https://arxiv.org/abs/2612.29415v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+          "url": "https://arxiv.org/abs/2612.29411v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+          "url": "https://arxiv.org/abs/2612.29410v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        },
+        {
+          "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+          "url": "https://arxiv.org/abs/2612.29405v1",
+          "detail": "arXiv preprint · 2026-12-17"
+        }
+      ]
     }
   },
   "history": {
@@ -213,11 +278,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 35032
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 35033
       }
     ],
     "https://github.com/anthropics/rattle": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 23311
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 23311
       }
     ],
@@ -225,11 +298,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 7064
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 7066
       }
     ],
     "https://github.com/jonathanmuller/NoModem": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 6644
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 6644
       }
     ],
@@ -237,11 +318,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 6389
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 6389
       }
     ],
     "https://github.com/azakhary/humanoit": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 4844
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 4844
       }
     ],
@@ -249,11 +338,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 4255
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 4255
       }
     ],
     "https://github.com/SirilLM/siri-llm": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 2342
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 2342
       }
     ],
@@ -261,11 +358,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 1944
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 1946
       }
     ],
     "https://github.com/nexu-io/opentv": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 1690
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 1690
       }
     ],
@@ -273,11 +378,19 @@
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
         "stars": 1670
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
+        "stars": 1671
       }
     ],
     "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": [
       {
         "at": "2026-12-20T12:05:17.714353+00:00",
+        "stars": 1444
+      },
+      {
+        "at": "2026-12-20T12:05:54.092742+00:00",
         "stars": 1444
       }
     ]
