@@ -1,0 +1,48 @@
+"""Collect public discovery metadata; retain last successful snapshot per source."""
+import json, os, tempfile
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "data/radar.json"
+def get(url, github=False):
+    headers = {"User-Agent": "MG-Public-Radar/1.0", "Accept": "application/json"}
+    if github and os.getenv("GITHUB_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    with urlopen(Request(url, headers=headers), timeout=25) as response:
+        return json.loads(response.read(5_000_000))
+def item(title, url, detail):
+    u = urlsplit(url)
+    if u.scheme != "https" or not u.hostname or u.username or u.password:
+        raise ValueError("Invalid public URL")
+    return {"title": str(title)[:180], "url": url, "detail": str(detail)[:220]}
+def github():
+    since = (datetime.now(timezone.utc)-timedelta(days=7)).date().isoformat()
+    data = get("https://api.github.com/search/repositories?"+urlencode({"q":"is:public created:>="+since,"sort":"stars","order":"desc","per_page":12}), True)
+    return [item(x["full_name"], x["html_url"], str(x["stargazers_count"])+" stars · "+(x.get("language") or "Other")) for x in data["items"] if x.get("private") is False and x.get("visibility")=="public" and x["html_url"].startswith("https://github.com/")]
+def hackernews():
+    data = get("https://hn.algolia.com/api/v1/search?"+urlencode({"tags":"front_page","hitsPerPage":12}))
+    return [item(x["title"], "https://news.ycombinator.com/item?id="+str(int(x["objectID"])), str(x.get("points") or 0)+" points") for x in data["hits"] if x.get("title")]
+def models():
+    data = get("https://huggingface.co/api/models?"+urlencode({"sort":"trendingScore","direction":-1,"limit":12}))
+    return [item(x["id"], "https://huggingface.co/"+x["id"], x.get("pipeline_tag") or "AI model") for x in data if x.get("private") is False and x.get("id")]
+def main():
+    old = json.loads(OUT.read_text()) if OUT.exists() else {"sources":{}}
+    sources = old["sources"]
+    success = 0
+    for key, fn in [("github",github),("news",hackernews),("models",models)]:
+        try:
+            items = fn()
+            if not items: raise ValueError("Empty response")
+            sources[key] = {"updated":datetime.now(timezone.utc).isoformat(),"items":items}
+            success += 1
+        except Exception as exc:
+            print(key, "refresh failed:", type(exc).__name__)
+    if not success: raise SystemExit("All sources failed; retaining snapshot")
+    OUT.parent.mkdir(exist_ok=True)
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps({"sources":sources},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(OUT)
+if __name__ == "__main__": main()
