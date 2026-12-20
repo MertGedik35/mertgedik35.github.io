@@ -1,0 +1,30 @@
+name: Refresh public radar
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update_radar.py', '.github/workflows/radar.yml']
+permissions:
+  contents: write
+concurrency:
+  group: public-radar
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/update_radar.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/radar.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh public radar snapshot"
+          git pull --rebase origin main
+          git push origin HEAD:main
