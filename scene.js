@@ -11,47 +11,17 @@ renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.15:1.5));
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.1,100);
 camera.position.z=9;
 const group=new THREE.Group();scene.add(group);
-const geo=new THREE.IcosahedronGeometry(1.65,1);
-const wire=new THREE.LineSegments(new THREE.WireframeGeometry(geo),new THREE.LineBasicMaterial({color:0xc8fa75,transparent:true,opacity:.27}));group.add(wire);
-const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.61,1),new THREE.MeshStandardMaterial({color:0x20271a,roughness:.48,metalness:.32,flatShading:true}));group.add(core);
-const orbit=new THREE.Group();group.add(orbit);
-for(let i=0;i<3;i++){const ring=new THREE.Mesh(new THREE.TorusGeometry(2.05+i*.15,.008,6,128),new THREE.MeshBasicMaterial({color:0xc8fa75,transparent:true,opacity:.23}));ring.rotation.set(.5+i*.7,.3+i*.6,i*.4);orbit.add(ring);}
-scene.add(new THREE.AmbientLight(0xc8fa75,1.2));const light=new THREE.DirectionalLight(0xffffff,2);light.position.set(3,4,5);scene.add(light);
-const rim=new THREE.DirectionalLight(0xa4bc76,2.4);rim.position.set(-4,1,-3);scene.add(rim);const fill=new THREE.DirectionalLight(0xc8fa75,.8);fill.position.set(-2,-3,2);scene.add(fill);
-// Deterministic orbital field, rendered in one draw call.
-const positions=[], colors=[], particleCount=mobile?180:420;
-const tint=new THREE.Color(0xc8fa75), neutral=new THREE.Color(0x8a9187);
-for(let i=0;i<particleCount;i++){
- const a=i*2.39996323, y=1-2*(i+.5)/particleCount, r=2.5+.65*(.5+.5*Math.sin(i*17.13)), q=Math.sqrt(1-y*y);
- positions.push(r*q*Math.cos(a),r*y,r*q*Math.sin(a));
- const c=i%5===0?tint:neutral;colors.push(c.r,c.g,c.b);
-}
-const fieldGeometry=new THREE.BufferGeometry();
-fieldGeometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
-fieldGeometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
-const field=new THREE.Points(fieldGeometry,new THREE.PointsMaterial({size:.025,vertexColors:true,transparent:true,opacity:.65,depthWrite:false}));
-scene.add(field);
-// A deterministic constellation: connected nodes orbit the central system.
-const nodes=[], links=[], nodeCount=mobile?24:48;
-for(let i=0;i<nodeCount;i++){
- const a=i*2.39996323,y=1-2*(i+.5)/nodeCount,q=Math.sqrt(1-y*y),r=2.35+.35*Math.sin(i*4.1);
- nodes.push(new THREE.Vector3(r*q*Math.cos(a),r*y,r*q*Math.sin(a)));
-}
-for(let i=0;i<nodes.length;i++){
- const nearest=nodes.map((v,j)=>({j,d:nodes[i].distanceToSquared(v)})).filter(x=>x.j!==i).sort((a,b)=>a.d-b.d).slice(0,3);
- for(const {j} of nearest){if(j>i)links.push(...nodes[i].toArray(),...nodes[j].toArray());}
-}
-const network=new THREE.Group();
-const linkGeometry=new THREE.BufferGeometry();
-linkGeometry.setAttribute('position',new THREE.Float32BufferAttribute(links,3));
-network.add(new THREE.LineSegments(linkGeometry,new THREE.LineBasicMaterial({color:0xa4bc76,transparent:true,opacity:.38})));
-const nodeGeometry=new THREE.BufferGeometry().setFromPoints(nodes);
-network.add(new THREE.Points(nodeGeometry,new THREE.PointsMaterial({color:0xc8fa75,size:.075,transparent:true,opacity:.9,depthWrite:false})));
-group.add(network);
+const geometry=new THREE.BoxGeometry(.78,.78,.78),edges=new THREE.EdgesGeometry(geometry);
+const material=new THREE.MeshStandardMaterial({color:0x354729,roughness:.8,metalness:.08});
+const outline=new THREE.LineBasicMaterial({color:0xc8fa75,transparent:true,opacity:.85});
+const pieces=[];
+for(let x=-1;x<=1;x++)for(let z=-1;z<=1;z++){const block=new THREE.Group();block.add(new THREE.Mesh(geometry,material),new THREE.LineSegments(edges,outline));const target=new THREE.Vector3(x*.91,0,z*.91);block.position.copy(target).multiplyScalar(1.65);group.add(block);pieces.push({block,target});}
+scene.add(new THREE.AmbientLight(0xffffff,1.2));const light=new THREE.DirectionalLight(0xffffff,2);light.position.set(3,5,4);scene.add(light);const rim=new THREE.DirectionalLight(0xc8fa75,.65);rim.position.set(-4,2,-3);scene.add(rim);
+group.rotation.set(.58,-.785,0);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');let px=0,py=0,visible=true,frame=0,elapsed=0,last=0,sx=0,sy=0;
 function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=Math.max(9,9/camera.aspect);camera.updateProjectionMatrix();renderer.render(scene,camera);}
 let lastRender=0;
-function draw(t){frame=0;if(!visible||document.hidden||reduced.matches)return;if(t-lastRender<(mobile?32:16)){frame=requestAnimationFrame(draw);return;}lastRender=t;elapsed+=last?Math.min(t-last,100):0;last=t;sx+=(px-sx)*.045;sy+=(py-sy)*.045;group.rotation.y=elapsed*.00022+sx*.55;group.rotation.x=.2+sy*.55;orbit.rotation.z=elapsed*.0001;network.rotation.y=-elapsed*.00012;network.rotation.z=.15*Math.sin(elapsed*.0003);field.rotation.y=-elapsed*.00006+sx*.12;field.rotation.x=sy*.12;renderer.render(scene,camera);frame=requestAnimationFrame(draw);}
+function draw(t){frame=0;if(!visible||document.hidden||reduced.matches)return;if(t-lastRender<(mobile?32:16)){frame=requestAnimationFrame(draw);return;}lastRender=t;elapsed+=last?Math.min(t-last,100):0;last=t;sx+=(px-sx)*.045;sy+=(py-sy)*.045;const phase=Math.min(1,Math.max(0,(elapsed-700)/3300));const ease=phase*phase*(3-2*phase);for(const {block,target} of pieces)block.position.copy(target).multiplyScalar(1.65-.65*ease);group.rotation.y=-.785+sx*.45;group.rotation.x=.58+sy*.35;renderer.render(scene,camera);frame=requestAnimationFrame(draw);}
 function start(){if(!frame&&visible&&!document.hidden&&!reduced.matches)frame=requestAnimationFrame(draw);}
 host.addEventListener('pointermove',e=>{const r=host.getBoundingClientRect();px=(e.clientX-r.left)/r.width-.5;py=(e.clientY-r.top)/r.height-.5;});
 host.addEventListener('pointerleave',()=>{px=py=0;});
