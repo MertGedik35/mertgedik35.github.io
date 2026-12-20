@@ -169,3 +169,24 @@ test('Turkish interface and live results remain localized across pages',async({p
  await page.locator('#language-toggle').click();
  await expect(page.locator('.comparison-chart h2')).toHaveText('Popularity signals');
 });
+
+test('Turkish visual evidence and centered identity fallback',async({page})=>{
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.route('https://api.github.com/**',r=>r.fulfill({status:503}));
+ await page.addInitScript(()=>localStorage.setItem('site-language','tr'));
+ for(const width of [390,1440]){
+  await page.setViewportSize({width,height:900});
+  for(const path of ['index.html','radar.html','labs.html','compare.html']){
+   await page.goto('http://127.0.0.1:8000/'+path);
+   await expect(page.locator('html')).toHaveAttribute('lang','tr');
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+   if(path==='index.html'){
+    const scene=await page.locator('.scene').boundingBox(),mark=await page.locator('.assembly-fallback').boundingBox();
+    expect(Math.abs(mark.x+mark.width/2-scene.x-scene.width/2)).toBeLessThan(12);
+    expect(Math.abs(mark.y+mark.height/2-scene.y-scene.height/2)).toBeLessThan(12);
+    await expect(page.locator('.brand span')).toHaveCSS('color','rgb(200, 250, 117)');
+   }
+   await page.screenshot({path:'visual-evidence/tr-'+path.replace('.html','')+'-'+width+'.png',fullPage:true,animations:'disabled'});
+  }
+ }
+});
