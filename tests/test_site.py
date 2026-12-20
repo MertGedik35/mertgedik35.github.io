@@ -24,6 +24,24 @@ class SiteTests(unittest.TestCase):
     if u.fragment:self.assertIn(u.fragment,p.ids)
     if u.path:self.assertTrue((ROOT/u.path).exists(),link)
    elif u.scheme:self.assertEqual(u.scheme,'https',link)
+ def test_shared_layout(self):
+  from scripts.site_layout import PAGES,synchronize
+  for name in PAGES:
+   with self.subTest(page=name):
+    source=(ROOT/name).read_text(encoding='utf-8')
+    self.assertEqual(source,synchronize(name,source))
+    p=Page();p.feed(source)
+    self.assertEqual(p.h1,1)
+    self.assertEqual(len(p.ids),len(set(p.ids)))
+    for link in p.links:
+     u=urlsplit(link)
+     if not u.scheme and not u.netloc:
+      target=ROOT/u.path if u.path else ROOT/name
+      if target.is_dir():target=target/'index.html'
+      self.assertTrue(target.exists(),link)
+      if u.fragment:
+       q=Page();q.feed(target.read_text(encoding='utf-8'))
+       self.assertIn(u.fragment,q.ids,link)
  def test_sitemap(self):
   tree=ET.parse(ROOT/'sitemap.xml')
   self.assertEqual(tree.find('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text,'https://mertgedik35.github.io/')
