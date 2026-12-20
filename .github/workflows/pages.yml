@@ -30,7 +30,7 @@ jobs:
       - run: |
           python3 -m unittest discover -s tests
           mkdir -p /tmp/public-site/data
-          cp compare.html compare.js index.html radar.html labs.html labs.js style.css scene.js activity.js experience.js language.js radar.js favicon.svg robots.txt sitemap.xml radar.xml .nojekyll /tmp/public-site/
+          cp navigation.js compare.html compare.js index.html radar.html labs.html labs.js style.css scene.js activity.js experience.js language.js radar.js favicon.svg robots.txt sitemap.xml radar.xml .nojekyll /tmp/public-site/
           cp data/radar.json /tmp/public-site/data/
       - uses: actions/upload-pages-artifact@v3
         with:
