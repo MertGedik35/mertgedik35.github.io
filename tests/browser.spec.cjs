@@ -140,3 +140,32 @@ test('radar compact overview preserves access to all discoveries',async({page})=
  await page.locator('#radar-category').selectOption('github');
  await expect(page.locator('.radar-item:visible')).toHaveCount(7);
 });
+
+test('Turkish interface and live results remain localized across pages',async({page})=>{
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.route('https://api.github.com/repos/**',r=>r.fulfill({json:{private:false,full_name:r.request().url().split('/repos/')[1],stargazers_count:10,forks_count:2,open_issues_count:1,language:'Python',archived:false}}));
+ await page.route('**/data/radar.json',r=>r.fulfill({json:{sources:{github:{items:[{title:'Example',detail:'Example',url:'https://github.com/example/one'}]}}}}));
+ await page.goto('http://127.0.0.1:8000/');
+ await page.locator('#language-toggle').click();
+ await expect(page.locator('#first-principles h2')).toHaveText('Ya hiç var olmasaydı?');
+ await expect(page.locator('.scene-label')).toContainText('YENİDEN KUR');
+ await expect(page.locator('.assembly-fallback i')).toHaveCount(9);
+ await page.goto('http://127.0.0.1:8000/radar.html');
+ await expect(page.locator('#radar-count')).toHaveText('1 sonuç');
+ await expect(page.locator('.radar-heading h2')).toHaveText('Açık kaynak');
+ await expect(page.locator('#radar-search')).toHaveAttribute('placeholder','Başlık ve konu ara');
+ await page.goto('http://127.0.0.1:8000/labs.html');
+ await page.locator('#json-in').fill('{');
+ await page.locator('#format').click();
+ await expect(page.locator('#json-out')).toContainText('Geçersiz JSON');
+ await page.locator('.tool-index a[href="#text-tool"]').click();
+ await page.locator('#words').fill('merhaba dünya');
+ await expect(page.locator('#words-out')).toHaveText('2 kelime · 13 karakter');
+ await page.goto('http://127.0.0.1:8000/compare.html');
+ await page.locator('#repo-a').fill('example/one');
+ await page.locator('#repo-b').fill('example/two');
+ await page.locator('#compare button').click();
+ await expect(page.locator('.comparison-chart h2')).toHaveText('Popülerlik göstergeleri');
+ await page.locator('#language-toggle').click();
+ await expect(page.locator('.comparison-chart h2')).toHaveText('Popularity signals');
+});
