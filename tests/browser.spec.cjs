@@ -99,3 +99,22 @@ test('3D CDN failure retains static fallback',async({page})=>{
 });
 
 test('focused labs deep links and navigation',async({page})=>{await page.goto('http://127.0.0.1:8000/labs.html#hash-tool');await expect(page.locator('#hash-tool')).toBeVisible();await expect(page.locator('#json-tool')).toBeHidden();await page.locator('.tool-index a[href="#json-tool"]').click();await expect(page.locator('#json-tool')).toBeVisible();await expect(page.locator('#hash-tool')).toBeHidden();await page.goBack();await expect(page.locator('#hash-tool')).toBeVisible()});
+
+test('populated comparison visual evidence',async({page})=>{
+ await page.route('https://api.github.com/repos/**',r=>{const name=r.request().url().split('/repos/')[1],first=name.endsWith('/one');return r.fulfill({json:{private:false,full_name:name,stargazers_count:first?12400:8600,forks_count:first?1280:940,open_issues_count:12,language:'TypeScript',license:{spdx_id:'MIT'},archived:false,pushed_at:'2026-12-19T12:00:00Z'}})});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ for(const width of [390,1440]){
+ await page.setViewportSize({width,height:900});await page.goto('http://127.0.0.1:8000/compare.html');
+ await page.locator('#repo-a').fill('example/one');await page.locator('#repo-b').fill('example/two');await page.locator('#compare button').click();
+ await expect(page.locator('.repository-card')).toHaveCount(2);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+ await page.screenshot({path:'visual-evidence/compare-populated-'+width+'.png',fullPage:true,animations:'disabled'});
+ }
+});
+test('normal motion scene evidence',async({page})=>{
+ await page.setViewportSize({width:1440,height:900});await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.route('https://api.github.com/**',r=>r.fulfill({status:503}));
+ await page.goto('http://127.0.0.1:8000/',{waitUntil:'load'});
+ try{await page.locator('.scene.ready').waitFor({timeout:15000});console.log('3D evidence: WebGL initialized');await page.screenshot({path:'visual-evidence/home-webgl-1440.png'});}
+ catch{console.log('3D evidence: WebGL or CDN unavailable; fallback only');await expect(page.locator('.orb')).toBeVisible();await page.screenshot({path:'visual-evidence/home-normal-fallback-1440.png'});}
+});
