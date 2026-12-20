@@ -118,3 +118,21 @@ test('normal motion scene evidence',async({page})=>{
  try{await page.locator('.scene.ready').waitFor({timeout:15000});console.log('3D evidence: WebGL initialized');await page.screenshot({path:'visual-evidence/home-webgl-1440.png'});}
  catch{console.log('3D evidence: WebGL or CDN unavailable; fallback only');await expect(page.locator('.orb')).toBeVisible();await page.screenshot({path:'visual-evidence/home-normal-fallback-1440.png'});}
 });
+
+test('radar compact overview preserves access to all discoveries',async({page})=>{
+ await page.route('**/data/radar.json',r=>r.fulfill({json:{sources:{github:{items:Array.from({length:7},(_,i)=>({title:'Project '+i,detail:'Example',url:'https://github.com/example/project-'+i}))}}}}));
+ await page.goto('http://127.0.0.1:8000/radar.html');
+ await expect(page.locator('.radar-item:visible')).toHaveCount(4);
+ await expect(page.locator('#radar-count')).toHaveText('7 results');
+ await page.locator('.radar-expand').click();
+ await expect(page.locator('.radar-item:visible')).toHaveCount(7);
+ await expect(page.locator('.radar-expand')).toHaveAttribute('aria-expanded','true');
+ await page.locator('.radar-expand').click();
+ await expect(page.locator('.radar-item:visible')).toHaveCount(4);
+ await page.locator('#radar-search').fill('Project 6');
+ await expect(page.locator('.radar-item:visible')).toHaveCount(1);
+ await expect(page.locator('.radar-item:visible')).toContainText('Project 6');
+ await page.locator('#radar-search').fill('');
+ await page.locator('#radar-category').selectOption('github');
+ await expect(page.locator('.radar-item:visible')).toHaveCount(7);
+});
