@@ -149,7 +149,7 @@ test('Turkish interface and live results remain localized across pages',async({p
  await page.locator('#language-toggle').click();
  await expect(page.locator('#first-principles h2')).toHaveText('Ya hiç var olmasaydı?');
  await expect(page.locator('.scene-label')).toContainText('YENİDEN KUR');
- await expect(page.locator('.assembly-fallback i')).toHaveCount(9);
+ await expect(page.locator('.assembly-fallback .identity-piece')).toHaveCount(9);
  await page.goto('http://127.0.0.1:8000/radar.html');
  await expect(page.locator('#radar-count')).toHaveText('1 sonuç');
  await expect(page.locator('.radar-heading h2')).toHaveText('Açık kaynak');
