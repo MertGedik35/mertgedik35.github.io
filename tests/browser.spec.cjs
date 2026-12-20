@@ -46,3 +46,5 @@ test('developer labs functional checks',async({page})=>{
  await expect(page.locator('#hash-out')).toHaveText('ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
 });
+
+test('shared navigation on all pages',async({page})=>{await page.setViewportSize({width:390,height:844});for(const path of ['','radar.html','labs.html','compare.html']){await page.goto('http://127.0.0.1:8000/'+path);await expect(page.locator('header nav')).toHaveCount(1);await expect(page.locator('footer')).toHaveCount(1);await expect(page.locator('#site-nav a')).toHaveCount(5);await page.locator('.menu-toggle').click();await expect(page.locator('#site-nav')).toBeVisible();await page.keyboard.press('Escape');await expect(page.locator('#site-nav')).toBeHidden();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy()}});
