@@ -35,6 +35,9 @@ def research():
         root = ET.fromstring(response.read(2_000_000))
     ns = {"a":"http://www.w3.org/2005/Atom"}
     return [item(" ".join(e.findtext("a:title",default="",namespaces=ns).split()),e.findtext("a:id",namespaces=ns).replace("http://arxiv.org/","https://arxiv.org/"),"arXiv preprint · "+e.findtext("a:published",default="",namespaces=ns)[:10]) for e in root.findall("a:entry",ns)]
+def agents():
+    data = get("https://api.github.com/search/repositories?"+urlencode({"q":"is:public archived:false topic:agent-skills","sort":"updated","order":"desc","per_page":12}), True)
+    return [item(x["full_name"],x["html_url"],str(x["stargazers_count"])+" stars · Agent Skills topic") for x in data["items"] if x.get("private") is False and x.get("visibility")=="public" and x["html_url"].startswith("https://github.com/")]
 def opportunities():
     # Official public program pages; availability and eligibility are not inferred.
     entries = [
@@ -60,12 +63,14 @@ def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else {"sources":{}}
     sources = old["sources"]
     success = 0
-    for key, fn in [("github",github),("news",hackernews),("models",models),("research",research)]:
+    refreshed = set()
+    for key, fn in [("github",github),("news",hackernews),("models",models),("research",research),("agents",agents)]:
         try:
             items = fn()
             if not items: raise ValueError("Empty response")
             sources[key] = {"updated":datetime.now(timezone.utc).isoformat(),"items":items}
             success += 1
+            refreshed.add(key)
         except Exception as exc:
             print(key, "refresh failed:", type(exc).__name__)
     sources["opportunities"] = {"updated":None,"items":opportunities()}
@@ -75,11 +80,12 @@ def main():
     history = old.get("history", {})
     now = datetime.now(timezone.utc)
     cutoff = (now-timedelta(days=30)).isoformat()
-    if sources.get("github",{}).get("updated","") >= (now-timedelta(minutes=5)).isoformat():
+    if "github" in refreshed:
         for entry in sources["github"]["items"]:
             if "stars" not in entry: continue
             samples = history.setdefault(entry["url"], [])
-            samples.append({"at":sources["github"]["updated"],"stars":entry["stars"]})
+            if not samples or samples[-1]["at"] != sources["github"]["updated"]:
+                samples.append({"at":sources["github"]["updated"],"stars":entry["stars"]})
     history = {url:[s for s in samples if s["at"]>=cutoff][-124:] for url,samples in history.items()}
     history = {url:samples for url,samples in history.items() if samples}
     for entry in sources.get("github",{}).get("items",[]):
