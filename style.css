@@ -28,3 +28,39 @@ button:disabled{opacity:.55;cursor:wait}textarea{resize:vertical}button,input,se
 /* Visual review: keep discovery and tools above the fold. */
 @media(min-width:761px){.hero h1{font-size:clamp(68px,7.2vw,108px)}.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.hero .intro{max-width:510px}.page-main{padding-top:44px}.compare-form{max-width:900px}}
 @media(max-width:760px){.hero{padding-top:32px;padding-bottom:52px}.hero h1{font-size:clamp(48px,12vw,76px)}.hero .scene{height:210px}.hero .hero-foot{bottom:10px}.page-main{padding-top:24px}.page-main h1{margin:16px 0}.page-main .intro{font-size:16px}.tool-layout{gap:16px;margin-top:20px}.tool-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.tool-index h2{grid-column:1/-1;margin:0 0 6px}.tool-index a{font-size:13px;min-width:0;overflow-wrap:anywhere}.radar-toolbar{padding:14px;gap:10px}.page-main>.cta{margin-top:14px}.radar-section h2{font-size:20px}}
+
+/* V4 candidate — editorial technology studio */
+:root{--bg:#090b10;--fg:#f5f5f7;--muted:#aeb4c2;--accent:#b9f6dd;--line:#292e39;--surface:#11151e;--radius:18px;--control-radius:10px}
+body{background:radial-gradient(ellipse at 85% 8%,#162337 0,transparent 36rem),var(--bg)}
+.shell{width:min(1280px,92%)}
+.site-header{min-height:84px;border-bottom:1px solid var(--line)}
+.brand{font-size:32px;letter-spacing:-.09em}
+.site-header nav{gap:clamp(12px,2vw,28px)}
+.hero{min-height:620px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.hero h1{font-size:clamp(68px,8vw,116px);letter-spacing:-.075em;line-height:.96}
+.hero h1 em{font-family:inherit;font-style:normal;font-weight:650;color:var(--accent)}
+.hero .eyebrow{color:var(--accent)}
+.hero .scene{height:490px;border:1px solid #303c50;border-radius:32px;background:radial-gradient(ellipse at 50% 45%,#24384b 0,#101722 48%,#0b1019 80%);overflow:hidden}
+.scene-label{bottom:18px;right:20px}
+.orb{inset:19%;background:radial-gradient(ellipse at 35% 30%,#527c83,#1a3548 40%,#101722 72%);border-color:#7ea5ad;box-shadow:0 0 70px #4a9aab22,inset 0 0 40px #a1e4d622}
+.hero .primary-action{padding:15px 20px}
+.hero .secondary-action{padding:15px 20px;background:#141a24}
+.section{padding:76px 0}
+.section h2{max-width:850px;font-size:clamp(36px,5.5vw,72px)}
+.hub-grid{gap:16px;background:transparent;border:0;overflow:visible}
+.hub-card{position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);min-height:280px;padding:26px;background:linear-gradient(150deg,#182635,#10151e 65%);transition:transform .25s,border-color .25s}
+.hub-card:nth-child(2){background:linear-gradient(150deg,#222139,#11151e 65%)}
+.hub-card:nth-child(3){background:linear-gradient(150deg,#19302d,#11151e 65%)}
+.hub-card:before{content:"";display:block;width:64px;height:64px;border:1px solid #a5d9d877;border-radius:50%;background:repeating-radial-gradient(circle,#a5d9d822 0 1px,transparent 2px 9px);margin-bottom:18px}
+.hub-card:nth-child(2):before{border-radius:12px;transform:rotate(-8deg);background:repeating-linear-gradient(45deg,#a5d9d822 0 1px,transparent 2px 9px)}
+.hub-card:nth-child(3):before{border-radius:12px;background:linear-gradient(90deg,transparent 45%,#a5d9d877 45% 55%,transparent 55%),repeating-linear-gradient(0deg,#a5d9d822 0 1px,transparent 2px 12px)}
+.hub-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.project{background:linear-gradient(145deg,#171e2a,#0e121a);min-height:360px}
+.project:hover{background:#171f2a}
+.glyph{height:150px}
+.page-main h1{font-size:clamp(42px,6vw,86px)}
+.radar-toolbar,.radar-section,.page-main .lab,.tool-index,.activity-card{background:var(--surface)}
+.radar-item{padding:18px 0}
+.site-footer{padding:32px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:24px;padding:36px 0 56px}.hero h1{font-size:clamp(52px,13vw,78px)}.hero .scene{height:260px;border-radius:22px}.hero-foot{font-size:9px}.section{padding:48px 0}.hub-card{min-height:230px}.hub-grid{grid-template-columns:1fr}.site-header{min-height:68px}.project{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.hub-card:hover{transform:none}}
