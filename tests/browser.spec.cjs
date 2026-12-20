@@ -70,3 +70,22 @@ for(const path of ['index.html','radar.html','labs.html','compare.html']){
   }
  });
 }
+
+// Verify that deferred 3D does not compromise the static experience.
+test('reduced motion avoids downloading Three.js',async({page})=>{
+ await page.emulateMedia({reducedMotion:'reduce'});
+ const requests=[];page.on('request',r=>{if(r.url().includes('three.module.js'))requests.push(r.url())});
+ await page.goto('http://127.0.0.1:8000/',{waitUntil:'load'});
+ await expect(page.locator('.orb')).toBeVisible();
+ await page.waitForTimeout(2800);
+ expect(requests).toEqual([]);
+});
+test('3D CDN failure retains static fallback',async({page})=>{
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.route('**/three.module.js',r=>r.abort());
+ const request=page.waitForRequest('**/three.module.js',{timeout:15000});
+ await page.goto('http://127.0.0.1:8000/',{waitUntil:'load'});
+ await request;
+ await expect(page.locator('.orb')).toBeVisible();
+ await expect(page.locator('.primary-action')).toBeVisible();
+});
