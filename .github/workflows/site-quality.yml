@@ -1,0 +1,20 @@
+name: Site quality
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: HTML, links, sitemap and public scope
+        run: python3 -m unittest discover -s tests -v
+      - name: JavaScript syntax
+        run: |
+          for file in *.js; do
+            node --input-type=module --check < "$file"
+          done
