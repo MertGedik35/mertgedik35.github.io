@@ -1,5 +1,6 @@
 """Collect public discovery metadata; retain last successful snapshot per source."""
 import json, os
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -28,11 +29,17 @@ def hackernews():
 def models():
     data = get("https://huggingface.co/api/models?"+urlencode({"sort":"trendingScore","direction":-1,"limit":12}))
     return [item(x["id"], "https://huggingface.co/"+x["id"], x.get("pipeline_tag") or "AI model") for x in data if x.get("private") is False and x.get("id")]
+def research():
+    url = "https://export.arxiv.org/api/query?"+urlencode({"search_query":"cat:cs.AI OR cat:cs.LG","sortBy":"submittedDate","sortOrder":"descending","max_results":12})
+    with urlopen(Request(url,headers={"User-Agent":"MG-Public-Radar/1.0"}),timeout=30) as response:
+        root = ET.fromstring(response.read(2_000_000))
+    ns = {"a":"http://www.w3.org/2005/Atom"}
+    return [item(" ".join(e.findtext("a:title",default="",namespaces=ns).split()),e.findtext("a:id",namespaces=ns).replace("http://arxiv.org/","https://arxiv.org/"),"arXiv preprint · "+e.findtext("a:published",default="",namespaces=ns)[:10]) for e in root.findall("a:entry",ns)]
 def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else {"sources":{}}
     sources = old["sources"]
     success = 0
-    for key, fn in [("github",github),("news",hackernews),("models",models)]:
+    for key, fn in [("github",github),("news",hackernews),("models",models),("research",research)]:
         try:
             items = fn()
             if not items: raise ValueError("Empty response")
@@ -64,4 +71,15 @@ def main():
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps({"sources":sources,"history":history},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(OUT)
+    rss = ET.Element("rss",version="2.0")
+    channel = ET.SubElement(rss,"channel")
+    for tag,value in [("title","Mert Gedik — Daily Radar"),("link","https://mertgedik35.github.io/radar.html"),("description","Automated public technology discoveries")]:
+        ET.SubElement(channel,tag).text=value
+    for key,source in sources.items():
+        for entry in source["items"]:
+            node=ET.SubElement(channel,"item")
+            for tag,value in [("title",entry["title"]),("link",entry["url"]),("description",entry["detail"]),("category",key)]:
+                ET.SubElement(node,tag).text=value
+            ET.SubElement(node,"guid",isPermaLink="true").text=entry["url"]
+    ET.ElementTree(rss).write(ROOT/"radar.xml",encoding="utf-8",xml_declaration=True)
 if __name__ == "__main__": main()
