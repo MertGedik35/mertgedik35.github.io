@@ -24,3 +24,25 @@ test('accessibility audit',async({page})=>{
  console.log(JSON.stringify(result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))));
  expect(result.violations.filter(v=>['critical','serious'].includes(v.impact))).toEqual([]);
 });
+
+test('developer labs functional checks',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('http://127.0.0.1:8000/labs.html');
+ await page.locator('#json-in').fill('{"a":1}');
+ await page.locator('#format').click();
+ await expect(page.locator('#json-out')).toContainText('"a": 1');
+ await page.locator('#json-in').fill('{');
+ await page.locator('#format').click();
+ await expect(page.locator('#json-out')).toContainText('Invalid JSON');
+ await page.locator('#stamp').fill('0');
+ await page.locator('#convert').click();
+ await expect(page.locator('#stamp-out')).toHaveText('1970-01-01T00:00:00.000Z');
+ await page.locator('#words').fill('hello world');
+ await expect(page.locator('#words-out')).toHaveText('2 words · 11 characters');
+ await page.locator('#prompt-in').fill('12345678');
+ await expect(page.locator('#prompt-out')).toContainText('2 estimated tokens');
+ await page.locator('#hash-in').fill('abc');
+ await page.locator('#hash').click();
+ await expect(page.locator('#hash-out')).toHaveText('ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+});
