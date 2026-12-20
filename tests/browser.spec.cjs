@@ -34,13 +34,21 @@ test('developer labs functional checks',async({page})=>{
  await page.locator('#json-in').fill('{');
  await page.locator('#format').click();
  await expect(page.locator('#json-out')).toContainText('Invalid JSON');
+ await page.locator('.tool-index a[href="#timestamp-tool"]').click();
+ await expect(page.locator('#timestamp-tool')).toBeVisible();
  await page.locator('#stamp').fill('0');
  await page.locator('#convert').click();
  await expect(page.locator('#stamp-out')).toHaveText('1970-01-01T00:00:00.000Z');
+ await page.locator('.tool-index a[href="#text-tool"]').click();
+ await expect(page.locator('#text-tool')).toBeVisible();
  await page.locator('#words').fill('hello world');
  await expect(page.locator('#words-out')).toHaveText('2 words · 11 characters');
+ await page.locator('.tool-index a[href="#prompt-tool"]').click();
+ await expect(page.locator('#prompt-tool')).toBeVisible();
  await page.locator('#prompt-in').fill('12345678');
  await expect(page.locator('#prompt-out')).toContainText('2 estimated tokens');
+ await page.locator('.tool-index a[href="#hash-tool"]').click();
+ await expect(page.locator('#hash-tool')).toBeVisible();
  await page.locator('#hash-in').fill('abc');
  await page.locator('#hash').click();
  await expect(page.locator('#hash-out')).toHaveText('ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');
@@ -89,3 +97,5 @@ test('3D CDN failure retains static fallback',async({page})=>{
  await expect(page.locator('.orb')).toBeVisible();
  await expect(page.locator('.primary-action')).toBeVisible();
 });
+
+test('focused labs deep links and navigation',async({page})=>{await page.goto('http://127.0.0.1:8000/labs.html#hash-tool');await expect(page.locator('#hash-tool')).toBeVisible();await expect(page.locator('#json-tool')).toBeHidden();await page.locator('.tool-index a[href="#json-tool"]').click();await expect(page.locator('#json-tool')).toBeVisible();await expect(page.locator('#hash-tool')).toBeHidden();await page.goBack();await expect(page.locator('#hash-tool')).toBeVisible()});
