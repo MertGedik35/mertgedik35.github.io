@@ -35,6 +35,27 @@ def research():
         root = ET.fromstring(response.read(2_000_000))
     ns = {"a":"http://www.w3.org/2005/Atom"}
     return [item(" ".join(e.findtext("a:title",default="",namespaces=ns).split()),e.findtext("a:id",namespaces=ns).replace("http://arxiv.org/","https://arxiv.org/"),"arXiv preprint · "+e.findtext("a:published",default="",namespaces=ns)[:10]) for e in root.findall("a:entry",ns)]
+def opportunities():
+    # Official public program pages; availability and eligibility are not inferred.
+    entries = [
+        ("GitHub Education","https://education.github.com/pack","Student benefits · eligibility applies"),
+        ("Microsoft for Startups","https://www.microsoft.com/en-us/startups","Startup resources · check current terms"),
+        ("Y Combinator Startup School","https://www.startupschool.org/","Founder education · check current access"),
+        ("Google for Startups","https://startup.google.com/","Startup programs · regional eligibility varies"),
+        ("freeCodeCamp","https://www.freecodecamp.org/","Free developer education"),
+        ("Hugging Face Learn","https://huggingface.co/learn","Open learning resources"),
+    ]
+    return [item(*entry) for entry in entries]
+def free_apis():
+    entries = [
+        ("GitHub REST API","https://docs.github.com/en/rest","Public repository metadata · rate limits"),
+        ("Hacker News API","https://github.com/HackerNews/API","Public technology discussions"),
+        ("Open-Meteo","https://open-meteo.com/","Weather · free non-commercial tier, terms apply"),
+        ("arXiv API","https://info.arxiv.org/help/api/index.html","Research metadata · usage limits"),
+        ("Open Library API","https://openlibrary.org/developers/api","Book metadata · usage limits"),
+        ("World Bank API","https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information","Global development indicators"),
+    ]
+    return [item(*entry) for entry in entries]
 def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else {"sources":{}}
     sources = old["sources"]
@@ -47,6 +68,8 @@ def main():
             success += 1
         except Exception as exc:
             print(key, "refresh failed:", type(exc).__name__)
+    sources["opportunities"] = {"updated":None,"items":opportunities()}
+    sources["apis"] = {"updated":None,"items":free_apis()}
     if not success: raise SystemExit("All sources failed; retaining snapshot")
     OUT.parent.mkdir(exist_ok=True)
     history = old.get("history", {})
