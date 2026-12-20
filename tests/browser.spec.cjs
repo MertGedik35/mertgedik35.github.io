@@ -54,3 +54,19 @@ test('radar search and category filters',async({page})=>{await page.route('**/da
 test('comparison public metadata and failure state',async({page})=>{await page.route('https://api.github.com/repos/**',r=>r.fulfill({json:{private:false,full_name:r.request().url().split('/repos/')[1],stargazers_count:10,forks_count:2,open_issues_count:1,language:'Python',license:{spdx_id:'MIT'},archived:false}}));await page.goto('http://127.0.0.1:8000/compare.html');await expect(page.locator('#compare-result')).toBeHidden();await page.locator('#repo-a').fill('example/one');await page.locator('#repo-b').fill('example/two');await page.locator('#compare button').click();await expect(page.locator('.compare-table')).toContainText('example/one');await page.locator('#repo-a').fill('invalid');await page.locator('#compare button').click();await expect(page.locator('#compare-status')).toContainText('owner/repository');await expect(page.locator('#compare-result')).toBeHidden()});
 
 test('responsive shell and persistent navigation language',async({page})=>{await page.route('https://api.github.com/**',r=>r.fulfill({status:503}));for(const width of [320,390,768,1024,1440,1920]){await page.setViewportSize({width,height:900});for(const path of ['','radar.html','labs.html','compare.html']){await page.goto('http://127.0.0.1:8000/'+path,{waitUntil:'domcontentloaded'});await expect(page.locator('#language-toggle')).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();if(width<=760){await page.locator('.menu-toggle').click();await expect(page.locator('#site-nav')).toBeVisible();await page.keyboard.press('Escape')}else await expect(page.locator('#site-nav')).toBeVisible()}}await page.locator('#language-toggle').click();await page.goto('http://127.0.0.1:8000/radar.html');await expect(page.locator('html')).toHaveAttribute('lang','tr');await expect(page.locator('h1')).toContainText('Günlük');await page.locator('#language-toggle').click();await expect(page.locator('html')).toHaveAttribute('lang','en')});
+
+for(const path of ['index.html','radar.html','labs.html','compare.html']){
+ test('visual evidence and accessibility '+path,async({page})=>{
+  const {AxeBuilder}=require('@axe-core/playwright');
+  await page.route('https://api.github.com/**',r=>r.fulfill({status:503}));
+  await page.emulateMedia({reducedMotion:'reduce'});
+  for(const width of [390,1440]){
+   await page.setViewportSize({width,height:900});
+   await page.goto('http://127.0.0.1:8000/'+path,{waitUntil:'domcontentloaded'});
+   await page.evaluate(()=>document.fonts.ready);
+   await page.screenshot({path:'visual-evidence/'+path.replace('.html','')+'-'+width+'.png',fullPage:true,animations:'disabled'});
+   const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
+   expect.soft(result.violations.filter(v=>['critical','serious'].includes(v.impact)),path+' '+width).toEqual([]);
+  }
+ });
+}
