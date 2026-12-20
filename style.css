@@ -106,3 +106,6 @@ body{background:radial-gradient(ellipse at 85% 8%,#20271a 0,transparent 36rem),v
 
 /* Shared identity: lime punctuation and nine fundamental blocks. */
 .site-header .brand span{color:#c8fa75}.assembly-fallback{inset:auto!important;left:50%!important;top:50%!important;width:44%;aspect-ratio:1;display:grid;grid-template-columns:repeat(3,1fr);gap:5%;transform:translate(-50%,-50%) rotateX(48deg) rotateZ(45deg)!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}.assembly-fallback i{display:block;background:#354729;border:1px solid #c8fa75;box-shadow:5px 5px 0 #182019}.scene.ready .assembly-fallback{display:none}
+
+/* Exact profile SVG geometry for the non-WebGL experience. */
+.assembly-fallback{width:min(78%,360px);aspect-ratio:280/240;display:block;transform:translate(-50%,-50%)!important}.assembly-fallback svg{display:block;width:100%;height:100%}.scene.ready .assembly-fallback{display:none}.hero-foot span:last-child{white-space:nowrap}@media(max-width:760px){.hero-foot{flex-wrap:wrap;gap:8px}.hero-foot span:first-child{max-width:100%}}
