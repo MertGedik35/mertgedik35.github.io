@@ -16,3 +16,11 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
  });
 }
+
+test('accessibility audit',async({page})=>{
+ const {AxeBuilder}=require('@axe-core/playwright');
+ await page.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});
+ const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
+ console.log(JSON.stringify(result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))));
+ expect(result.violations.filter(v=>['critical','serious'].includes(v.impact))).toEqual([]);
+});
