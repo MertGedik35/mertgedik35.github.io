@@ -1,0 +1,39 @@
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Refresh public radar"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: website-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - run: |
+          python3 -m unittest discover -s tests
+          mkdir -p /tmp/public-site/data
+          cp index.html radar.html style.css scene.js activity.js experience.js language.js radar.js favicon.svg robots.txt sitemap.xml radar.xml .nojekyll /tmp/public-site/
+          cp data/radar.json /tmp/public-site/data/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/public-site
+      - uses: actions/deploy-pages@v4
+        id: deployment
