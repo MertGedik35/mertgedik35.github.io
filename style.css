@@ -101,3 +101,5 @@ body{background:radial-gradient(ellipse at 85% 8%,#20271a 0,transparent 36rem),v
 
 /* Three-line personal manifesto: keep both languages readable at narrow widths. */
 .hero-copy{min-width:0}.hero h1{font-size:clamp(36px,4.7vw,72px);line-height:1.06;letter-spacing:-.055em;overflow-wrap:normal}html[lang=tr] .hero h1{font-size:clamp(30px,3.8vw,60px)}@media(max-width:760px){.hero h1{font-size:clamp(32px,9vw,64px)}html[lang=tr] .hero h1{font-size:clamp(27px,7vw,52px)}}
+
+.principle-example{max-width:850px;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,36px);background:linear-gradient(145deg,#20271a,#17191b)}.principle-example h3{font-size:clamp(24px,3vw,36px);margin:0 0 16px}.principle-example ol{padding-left:1.6em;line-height:1.65}.principle-example li{padding:8px 0}.principle-example li::marker{color:var(--accent);font-weight:650}.principle-note{font-size:13px;color:var(--muted)}
