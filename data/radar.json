@@ -1,157 +1,157 @@
 {
   "sources": {
     "github": {
-      "updated": "2026-12-24T13:59:30.236873+00:00",
+      "updated": "2026-12-24T22:59:12.315149+00:00",
       "items": [
         {
           "title": "anthropics/rattle",
           "url": "https://github.com/anthropics/rattle",
-          "detail": "32762 stars · Rust",
-          "stars": 32762,
-          "growth_24h": 699
+          "detail": "32923 stars · Rust",
+          "stars": 32923,
+          "growth_24h": 539
         },
         {
           "title": "the-shop/mitnc",
           "url": "https://github.com/the-shop/mitnc",
-          "detail": "23915 stars · Other",
-          "stars": 23915,
-          "growth_24h": 837
+          "detail": "24076 stars · Other",
+          "stars": 24076,
+          "growth_24h": 653
         },
         {
           "title": "jonathanmuller/NoModem",
           "url": "https://github.com/jonathanmuller/NoModem",
-          "detail": "11177 stars · C",
-          "stars": 11177,
-          "growth_24h": 320
+          "detail": "11301 stars · C",
+          "stars": 11301,
+          "growth_24h": 282
         },
         {
           "title": "21ar/open-ui",
           "url": "https://github.com/21ar/open-ui",
-          "detail": "4015 stars · Python",
-          "stars": 4015,
-          "growth_24h": 755
+          "detail": "4208 stars · Python",
+          "stars": 4208,
+          "growth_24h": 637
         },
         {
           "title": "Bndrwe/bob",
           "url": "https://github.com/Bndrwe/bob",
-          "detail": "3728 stars · Python",
-          "stars": 3728,
-          "growth_24h": 382
-        },
-        {
-          "title": "Taichu-AI/ZDTaichu5.1-4B",
-          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "detail": "2521 stars · Python",
-          "stars": 2521
+          "detail": "3823 stars · Python",
+          "stars": 3823,
+          "growth_24h": 357
         },
         {
           "title": "PycKamil/skyfall",
           "url": "https://github.com/PycKamil/skyfall",
-          "detail": "2450 stars · Swift",
-          "stars": 2450
+          "detail": "2636 stars · Swift",
+          "stars": 2636,
+          "growth_24h": 842
+        },
+        {
+          "title": "Taichu-AI/ZDTaichu5.1-4B",
+          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+          "detail": "2518 stars · Python",
+          "stars": 2518
         },
         {
           "title": "khanhduytran0/3uFPSync",
           "url": "https://github.com/khanhduytran0/3uFPSync",
-          "detail": "2131 stars · Python",
-          "stars": 2131,
-          "growth_24h": 60
+          "detail": "2154 stars · Python",
+          "stars": 2154,
+          "growth_24h": 71
+        },
+        {
+          "title": "cvhris144/uncensored-ai-photo-video-generators",
+          "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+          "detail": "1999 stars · Other",
+          "stars": 1999
         },
         {
           "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
           "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-          "detail": "1930 stars · Python",
-          "stars": 1930,
-          "growth_24h": -309
+          "detail": "1929 stars · Python",
+          "stars": 1929,
+          "growth_24h": 1
         },
         {
           "title": "Sudhendra/pretrain-index",
           "url": "https://github.com/Sudhendra/pretrain-index",
-          "detail": "1790 stars · TypeScript",
-          "stars": 1790,
-          "growth_24h": 36
+          "detail": "1795 stars · TypeScript",
+          "stars": 1795
         },
         {
           "title": "51bodila/101-percent-of-astra-6.3",
           "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-          "detail": "1570 stars · PowerShell",
-          "stars": 1570
-        },
-        {
-          "title": "vunokfertoas/codex-jailbreak",
-          "url": "https://github.com/vunokfertoas/codex-jailbreak",
-          "detail": "1539 stars · Python",
-          "stars": 1539
+          "detail": "1575 stars · PowerShell",
+          "stars": 1575
         }
       ]
     },
     "news": {
-      "updated": "2026-12-24T13:59:30.485435+00:00",
+      "updated": "2026-12-24T22:59:12.590831+00:00",
       "items": [
         {
           "title": "Shellvetica",
           "url": "https://news.ycombinator.com/item?id=51025885",
-          "detail": "1195 points"
-        },
-        {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=50999769",
-          "detail": "783 points"
-        },
-        {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "url": "https://news.ycombinator.com/item?id=51030873",
-          "detail": "543 points"
-        },
-        {
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "url": "https://news.ycombinator.com/item?id=51033885",
-          "detail": "489 points"
-        },
-        {
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "url": "https://news.ycombinator.com/item?id=51036197",
-          "detail": "471 points"
-        },
-        {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://news.ycombinator.com/item?id=51026332",
-          "detail": "461 points"
-        },
-        {
-          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "url": "https://news.ycombinator.com/item?id=51030851",
-          "detail": "410 points"
-        },
-        {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://news.ycombinator.com/item?id=51025260",
-          "detail": "384 points"
+          "detail": "1323 points"
         },
         {
           "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
           "url": "https://news.ycombinator.com/item?id=51036170",
-          "detail": "326 points"
+          "detail": "1025 points"
         },
         {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "url": "https://news.ycombinator.com/item?id=51036267",
-          "detail": "285 points"
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://news.ycombinator.com/item?id=51027595",
+          "detail": "742 points"
         },
         {
-          "title": "Paged Out Issue #10 [pdf]",
-          "url": "https://news.ycombinator.com/item?id=51028780",
-          "detail": "277 points"
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "detail": "709 points"
         },
         {
-          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "url": "https://news.ycombinator.com/item?id=51029028",
-          "detail": "233 points"
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://news.ycombinator.com/item?id=51036098",
+          "detail": "593 points"
+        },
+        {
+          "title": "Getting Started with Open Models",
+          "url": "https://news.ycombinator.com/item?id=50991550",
+          "detail": "456 points"
+        },
+        {
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "detail": "394 points"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://news.ycombinator.com/item?id=51039008",
+          "detail": "369 points"
+        },
+        {
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://news.ycombinator.com/item?id=51035653",
+          "detail": "207 points"
+        },
+        {
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "url": "https://news.ycombinator.com/item?id=51035998",
+          "detail": "191 points"
+        },
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "url": "https://news.ycombinator.com/item?id=51040075",
+          "detail": "155 points"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://news.ycombinator.com/item?id=51041924",
+          "detail": "144 points"
         }
       ]
     },
     "models": {
-      "updated": "2026-12-24T13:59:30.610664+00:00",
+      "updated": "2026-12-24T22:59:12.652443+00:00",
       "items": [
         {
           "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -179,19 +179,14 @@
           "detail": "text-generation"
         },
         {
-          "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-          "detail": "image-text-to-text"
+          "title": "zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "detail": "text-generation"
         },
         {
           "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
           "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
           "detail": "image-text-to-text"
-        },
-        {
-          "title": "zai-org/GLM-5.4",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "detail": "text-generation"
         },
         {
           "title": "apple/FLiTo",
@@ -201,6 +196,11 @@
         {
           "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
           "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "detail": "image-text-to-text"
+        },
+        {
+          "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
           "detail": "image-text-to-text"
         },
         {
@@ -216,7 +216,7 @@
       ]
     },
     "research": {
-      "updated": "2026-12-24T13:59:30.949754+00:00",
+      "updated": "2026-12-24T22:59:12.959945+00:00",
       "items": [
         {
           "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
@@ -351,66 +351,66 @@
       ]
     },
     "agents": {
-      "updated": "2026-12-24T13:59:31.414671+00:00",
+      "updated": "2026-12-24T22:59:13.398059+00:00",
       "items": [
         {
-          "title": "kanfu-panda/pdlc-skills",
-          "url": "https://github.com/kanfu-panda/pdlc-skills",
-          "detail": "19 stars · Agent Skills topic"
-        },
-        {
-          "title": "griddynamics/rosetta",
-          "url": "https://github.com/griddynamics/rosetta",
-          "detail": "387 stars · Agent Skills topic"
-        },
-        {
-          "title": "quddus-larik/DirFlow",
-          "url": "https://github.com/quddus-larik/DirFlow",
+          "title": "BenjyLimmy/onword",
+          "url": "https://github.com/BenjyLimmy/onword",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "aijacob/spillcheck",
-          "url": "https://github.com/aijacob/spillcheck",
+          "title": "henrihallik/fetchdelta-client",
+          "url": "https://github.com/henrihallik/fetchdelta-client",
+          "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "kirilldodon2-ux/drawing-flight",
+          "url": "https://github.com/kirilldodon2-ux/drawing-flight",
           "detail": "1 stars · Agent Skills topic"
         },
         {
-          "title": "TeFuirnever/azhou-ai-hub",
-          "url": "https://github.com/TeFuirnever/azhou-ai-hub",
+          "title": "magthx/skillpurge",
+          "url": "https://github.com/magthx/skillpurge",
+          "detail": "1 stars · Agent Skills topic"
+        },
+        {
+          "title": "primitivesystemsdev/nextjs-background-jobs",
+          "url": "https://github.com/primitivesystemsdev/nextjs-background-jobs",
+          "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "fossasia/arnstack",
+          "url": "https://github.com/fossasia/arnstack",
+          "detail": "1495 stars · Agent Skills topic"
+        },
+        {
+          "title": "roberttraiangeorgescu-web/OHMC",
+          "url": "https://github.com/roberttraiangeorgescu-web/OHMC",
+          "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "granteagon/rigger",
+          "url": "https://github.com/granteagon/rigger",
+          "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "dclaumanndeveloper/mega-skills",
+          "url": "https://github.com/dclaumanndeveloper/mega-skills",
           "detail": "4 stars · Agent Skills topic"
         },
         {
-          "title": "SkinsMoney/skinsmoney-ai-skill",
-          "url": "https://github.com/SkinsMoney/skinsmoney-ai-skill",
-          "detail": "0 stars · Agent Skills topic"
+          "title": "bronz3beard/ai.tech-lead-stack",
+          "url": "https://github.com/bronz3beard/ai.tech-lead-stack",
+          "detail": "3 stars · Agent Skills topic"
         },
         {
-          "title": "blueclause/skills",
-          "url": "https://github.com/blueclause/skills",
-          "detail": "0 stars · Agent Skills topic"
+          "title": "JunLin615/os-optics-kit",
+          "url": "https://github.com/JunLin615/os-optics-kit",
+          "detail": "9 stars · Agent Skills topic"
         },
         {
-          "title": "arda-tuz/public-skills",
-          "url": "https://github.com/arda-tuz/public-skills",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "gozajpeg/gemin",
-          "url": "https://github.com/gozajpeg/gemin",
-          "detail": "1 stars · Agent Skills topic"
-        },
-        {
-          "title": "email-marketing-skills-hub/email-campaigns-skills",
-          "url": "https://github.com/email-marketing-skills-hub/email-campaigns-skills",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "Surfire/Mira",
-          "url": "https://github.com/Surfire/Mira",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "sushantpadha/skills",
-          "url": "https://github.com/sushantpadha/skills",
+          "title": "LoveChef/swarm-it",
+          "url": "https://github.com/LoveChef/swarm-it",
           "detail": "0 stars · Agent Skills topic"
         }
       ]
@@ -535,6 +535,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 32762
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 32923
       }
     ],
     "https://github.com/the-shop/mitnc": [
@@ -605,6 +609,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 23915
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 24076
       }
     ],
     "https://github.com/jonathanmuller/NoModem": [
@@ -675,6 +683,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 11177
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 11301
       }
     ],
     "https://github.com/saadkamal/opensky": [
@@ -945,6 +957,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 3728
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 3823
       }
     ],
     "https://github.com/nexu-io/opentv": [
@@ -1159,6 +1175,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 1930
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 1929
       }
     ],
     "https://github.com/khanhduytran0/3uFPSync": [
@@ -1189,6 +1209,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 2131
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 2154
       }
     ],
     "https://github.com/21ar/open-ui": [
@@ -1215,6 +1239,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 4015
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 4208
       }
     ],
     "https://github.com/Sudhendra/pretrain-index": [
@@ -1233,6 +1261,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 1790
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 1795
       }
     ],
     "https://github.com/PycKamil/skyfall": [
@@ -1247,6 +1279,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 2450
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 2636
       }
     ],
     "https://github.com/51bodila/101-percent-of-astra-6.3": [
@@ -1257,6 +1293,10 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 1570
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 1575
       }
     ],
     "https://github.com/RitOnchain/opentick": [
@@ -1275,12 +1315,22 @@
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 2521
+      },
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 2518
       }
     ],
     "https://github.com/vunokfertoas/codex-jailbreak": [
       {
         "at": "2026-12-24T13:59:30.236873+00:00",
         "stars": 1539
+      }
+    ],
+    "https://github.com/cvhris144/uncensored-ai-photo-video-generators": [
+      {
+        "at": "2026-12-24T22:59:12.315149+00:00",
+        "stars": 1999
       }
     ]
   }
