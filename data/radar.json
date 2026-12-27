@@ -1,154 +1,156 @@
 {
   "sources": {
     "github": {
-      "updated": "2026-12-27T05:51:20.776674+00:00",
+      "updated": "2026-12-27T13:26:04.046101+00:00",
       "items": [
         {
           "title": "fursonek/smooth",
           "url": "https://github.com/fursonek/smooth",
-          "detail": "6708 stars · Rust",
-          "stars": 6708,
-          "growth_24h": 3243
+          "detail": "7621 stars · Rust",
+          "stars": 7621,
+          "growth_24h": 2822
         },
         {
           "title": "yetone/alma",
           "url": "https://github.com/yetone/alma",
-          "detail": "6286 stars · Go",
-          "stars": 6286,
-          "growth_24h": 961
+          "detail": "6549 stars · Go",
+          "stars": 6549,
+          "growth_24h": 734
         },
         {
           "title": "21ar/open-ui",
           "url": "https://github.com/21ar/open-ui",
-          "detail": "5045 stars · Python",
-          "stars": 5045,
-          "growth_24h": 308
+          "detail": "5201 stars · Python",
+          "stars": 5201,
+          "growth_24h": 381
         },
         {
           "title": "anomalyco/bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
-          "detail": "3279 stars · C",
-          "stars": 3279
+          "detail": "3791 stars · C",
+          "stars": 3791,
+          "growth_24h": 2108
         },
         {
           "title": "context-dot-dev/blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
-          "detail": "2340 stars · JavaScript",
-          "stars": 2340
+          "detail": "2760 stars · JavaScript",
+          "stars": 2760,
+          "growth_24h": 1523
         },
         {
           "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
           "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-          "detail": "2277 stars · Other",
-          "stars": 2277
-        },
-        {
-          "title": "jualatikah/rob",
-          "url": "https://github.com/jualatikah/rob",
-          "detail": "1618 stars · CSS",
-          "stars": 1618
-        },
-        {
-          "title": "vunokfertoas/codex-jailbreak",
-          "url": "https://github.com/vunokfertoas/codex-jailbreak",
-          "detail": "1599 stars · Python",
-          "stars": 1599,
-          "growth_24h": 16
+          "detail": "2618 stars · Other",
+          "stars": 2618,
+          "growth_24h": 1392
         },
         {
           "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
           "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-          "detail": "1547 stars · Other",
-          "stars": 1547
+          "detail": "2184 stars · Other",
+          "stars": 2184
+        },
+        {
+          "title": "jualatikah/rob",
+          "url": "https://github.com/jualatikah/rob",
+          "detail": "1968 stars · CSS",
+          "stars": 1968
+        },
+        {
+          "title": "ThornMinister31/Lossless-Scaling-Desktop",
+          "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+          "detail": "1633 stars · HTML",
+          "stars": 1633
+        },
+        {
+          "title": "vunokfertoas/codex-jailbreak",
+          "url": "https://github.com/vunokfertoas/codex-jailbreak",
+          "detail": "1605 stars · Python",
+          "stars": 1605,
+          "growth_24h": 19
         },
         {
           "title": "pingdotgg/t3os",
           "url": "https://github.com/pingdotgg/t3os",
-          "detail": "1410 stars · Python",
-          "stars": 1410
+          "detail": "1525 stars · Python",
+          "stars": 1525
         },
         {
-          "title": "whstudio123/ChipCell",
-          "url": "https://github.com/whstudio123/ChipCell",
-          "detail": "1249 stars · C",
-          "stars": 1249,
-          "growth_24h": 45
-        },
-        {
-          "title": "qybaihe/skyphone",
-          "url": "https://github.com/qybaihe/skyphone",
-          "detail": "1242 stars · Rust",
-          "stars": 1242
+          "title": "rysana-os/ftlc",
+          "url": "https://github.com/rysana-os/ftlc",
+          "detail": "1344 stars · C++",
+          "stars": 1344
         }
       ]
     },
     "news": {
-      "updated": "2026-12-27T05:51:22.328874+00:00",
+      "updated": "2026-12-27T13:26:04.280100+00:00",
       "items": [
-        {
-          "title": "Tell HN: Everyone is building something and no one is using anything",
-          "url": "https://news.ycombinator.com/item?id=51061881",
-          "detail": "1529 points"
-        },
         {
           "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "url": "https://news.ycombinator.com/item?id=51062875",
-          "detail": "915 points"
+          "detail": "1090 points"
         },
         {
           "title": "The bitter lesson of biology: Compute doesn’t always win",
           "url": "https://news.ycombinator.com/item?id=51061657",
-          "detail": "334 points"
-        },
-        {
-          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-          "url": "https://news.ycombinator.com/item?id=51055663",
-          "detail": "291 points"
-        },
-        {
-          "title": "Roughly Here: Finds where you are from network delay alone",
-          "url": "https://news.ycombinator.com/item?id=51053815",
-          "detail": "262 points"
-        },
-        {
-          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-          "url": "https://news.ycombinator.com/item?id=51057952",
-          "detail": "205 points"
-        },
-        {
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "url": "https://news.ycombinator.com/item?id=51063954",
-          "detail": "170 points"
-        },
-        {
-          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-          "url": "https://news.ycombinator.com/item?id=51052680",
-          "detail": "168 points"
-        },
-        {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "url": "https://news.ycombinator.com/item?id=51066416",
-          "detail": "164 points"
-        },
-        {
-          "title": "We Built the Saturn V",
-          "url": "https://news.ycombinator.com/item?id=51032454",
-          "detail": "154 points"
-        },
-        {
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-          "url": "https://news.ycombinator.com/item?id=51066798",
-          "detail": "143 points"
+          "detail": "421 points"
         },
         {
           "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
           "url": "https://news.ycombinator.com/item?id=51065904",
-          "detail": "139 points"
+          "detail": "396 points"
+        },
+        {
+          "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "url": "https://news.ycombinator.com/item?id=51055663",
+          "detail": "331 points"
+        },
+        {
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "url": "https://news.ycombinator.com/item?id=51057952",
+          "detail": "242 points"
+        },
+        {
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "url": "https://news.ycombinator.com/item?id=51066416",
+          "detail": "206 points"
+        },
+        {
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://news.ycombinator.com/item?id=51072023",
+          "detail": "199 points"
+        },
+        {
+          "title": "State of Obsidian 2026",
+          "url": "https://news.ycombinator.com/item?id=51067212",
+          "detail": "189 points"
+        },
+        {
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "url": "https://news.ycombinator.com/item?id=51066798",
+          "detail": "181 points"
+        },
+        {
+          "title": "Dav1d 1.6.0 Concorde",
+          "url": "https://news.ycombinator.com/item?id=51071146",
+          "detail": "175 points"
+        },
+        {
+          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "url": "https://news.ycombinator.com/item?id=51072633",
+          "detail": "138 points"
+        },
+        {
+          "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+          "url": "https://news.ycombinator.com/item?id=51070087",
+          "detail": "126 points"
         }
       ]
     },
     "models": {
-      "updated": "2026-12-27T05:51:22.348304+00:00",
+      "updated": "2026-12-27T13:26:04.406252+00:00",
       "items": [
         {
           "title": "meta-models/Muse-Glimmer-1.5-30B",
@@ -191,11 +193,6 @@
           "detail": "image-text-to-text"
         },
         {
-          "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-          "detail": "image-text-to-text"
-        },
-        {
           "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
           "detail": "image-text-to-text"
@@ -209,11 +206,16 @@
           "title": "inclusionAI/Ling-3.3-flash",
           "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
           "detail": "image-text-to-text"
+        },
+        {
+          "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "detail": "image-text-to-text"
         }
       ]
     },
     "research": {
-      "updated": "2026-12-27T05:51:22.448055+00:00",
+      "updated": "2026-12-27T13:26:04.580255+00:00",
       "items": [
         {
           "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -348,67 +350,67 @@
       ]
     },
     "agents": {
-      "updated": "2026-12-27T05:51:22.883069+00:00",
+      "updated": "2026-12-27T13:26:05.019788+00:00",
       "items": [
         {
-          "title": "morluto/rea",
-          "url": "https://github.com/morluto/rea",
-          "detail": "511917 stars · Agent Skills topic"
-        },
-        {
-          "title": "81OvO/MechRunbook",
-          "url": "https://github.com/81OvO/MechRunbook",
+          "title": "nazaa-arch/uupdp-mcp-skill",
+          "url": "https://github.com/nazaa-arch/uupdp-mcp-skill",
           "detail": "2 stars · Agent Skills topic"
         },
         {
-          "title": "bhanupsc-thakur/ai-film-director",
-          "url": "https://github.com/bhanupsc-thakur/ai-film-director",
+          "title": "QuietIntelligenceLLC/interview-me",
+          "url": "https://github.com/QuietIntelligenceLLC/interview-me",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "bartergoru-boop/trendsee-skills",
-          "url": "https://github.com/bartergoru-boop/trendsee-skills",
-          "detail": "0 stars · Agent Skills topic"
+          "title": "57blocks/ai-security-audit",
+          "url": "https://github.com/57blocks/ai-security-audit",
+          "detail": "97 stars · Agent Skills topic"
         },
         {
-          "title": "oxvishall/can-it-go",
-          "url": "https://github.com/oxvishall/can-it-go",
-          "detail": "3 stars · Agent Skills topic"
-        },
-        {
-          "title": "Aperivue/medsci-skills",
-          "url": "https://github.com/Aperivue/medsci-skills",
-          "detail": "449 stars · Agent Skills topic"
-        },
-        {
-          "title": "loopling-ai/script-to-film",
-          "url": "https://github.com/loopling-ai/script-to-film",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "nexu-io/opentv",
-          "url": "https://github.com/nexu-io/opentv",
-          "detail": "2667 stars · Agent Skills topic"
-        },
-        {
-          "title": "jaredchu/agents-collab",
-          "url": "https://github.com/jaredchu/agents-collab",
+          "title": "eltonliz/pm-os",
+          "url": "https://github.com/eltonliz/pm-os",
           "detail": "5 stars · Agent Skills topic"
         },
         {
-          "title": "openpouch/claude-plugin",
-          "url": "https://github.com/openpouch/claude-plugin",
+          "title": "adilsonpvh-ai/padrao-docs",
+          "url": "https://github.com/adilsonpvh-ai/padrao-docs",
+          "detail": "2 stars · Agent Skills topic"
+        },
+        {
+          "title": "vaportown/vapor-browser",
+          "url": "https://github.com/vaportown/vapor-browser",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "orphik/specprism",
-          "url": "https://github.com/orphik/specprism",
-          "detail": "1 stars · Agent Skills topic"
+          "title": "sourcepost/skill",
+          "url": "https://github.com/sourcepost/skill",
+          "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "angting-ai/zh-tw-l10n-check",
-          "url": "https://github.com/angting-ai/zh-tw-l10n-check",
+          "title": "ThinkInAIXYZ/deepchat",
+          "url": "https://github.com/ThinkInAIXYZ/deepchat",
+          "detail": "6466 stars · Agent Skills topic"
+        },
+        {
+          "title": "Keen1201/MuseDirector",
+          "url": "https://github.com/Keen1201/MuseDirector",
           "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "aCash9/traceify",
+          "url": "https://github.com/aCash9/traceify",
+          "detail": "0 stars · Agent Skills topic"
+        },
+        {
+          "title": "berkayceylan/ai-project-setup",
+          "url": "https://github.com/berkayceylan/ai-project-setup",
+          "detail": "3 stars · Agent Skills topic"
+        },
+        {
+          "title": "avivsinai/agent-message-queue",
+          "url": "https://github.com/avivsinai/agent-message-queue",
+          "detail": "100 stars · Agent Skills topic"
         }
       ]
     }
@@ -1328,6 +1330,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 5045
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 5201
       }
     ],
     "https://github.com/Sudhendra/pretrain-index": [
@@ -1522,6 +1528,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 1599
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 1605
       }
     ],
     "https://github.com/cvhris144/uncensored-ai-photo-video-generators": [
@@ -1574,6 +1584,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 6286
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 6549
       }
     ],
     "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": [
@@ -1616,6 +1630,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 6708
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 7621
       }
     ],
     "https://github.com/adaptyteam/paywall-expert": [
@@ -1636,6 +1654,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 3279
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 3791
       }
     ],
     "https://github.com/context-dot-dev/blood-browser": [
@@ -1650,6 +1672,10 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 2340
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 2760
       }
     ],
     "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": [
@@ -1664,30 +1690,58 @@
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 2277
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 2618
       }
     ],
     "https://github.com/jualatikah/rob": [
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 1618
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 1968
       }
     ],
     "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": [
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 1547
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 2184
       }
     ],
     "https://github.com/pingdotgg/t3os": [
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 1410
+      },
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 1525
       }
     ],
     "https://github.com/qybaihe/skyphone": [
       {
         "at": "2026-12-27T05:51:20.776674+00:00",
         "stars": 1242
+      }
+    ],
+    "https://github.com/ThornMinister31/Lossless-Scaling-Desktop": [
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 1633
+      }
+    ],
+    "https://github.com/rysana-os/ftlc": [
+      {
+        "at": "2026-12-27T13:26:04.046101+00:00",
+        "stars": 1344
       }
     ]
   }
