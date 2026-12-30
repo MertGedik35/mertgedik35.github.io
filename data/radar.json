@@ -1,158 +1,157 @@
 {
   "sources": {
     "github": {
-      "updated": "2026-12-29T20:00:33.953814+00:00",
+      "updated": "2026-12-30T06:37:25.261904+00:00",
       "items": [
         {
           "title": "fursonek/smooth",
           "url": "https://github.com/fursonek/smooth",
-          "detail": "11886 stars · Rust",
-          "stars": 11886,
-          "growth_24h": 1321
+          "detail": "12394 stars · Rust",
+          "stars": 12394,
+          "growth_24h": 1298
         },
         {
           "title": "yetone/alma",
           "url": "https://github.com/yetone/alma",
-          "detail": "8023 stars · Go",
-          "stars": 8023,
-          "growth_24h": 365
+          "detail": "8130 stars · Go",
+          "stars": 8130,
+          "growth_24h": 285
         },
         {
           "title": "anomalyco/bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
-          "detail": "6738 stars · C",
-          "stars": 6738,
-          "growth_24h": 923
+          "detail": "7097 stars · C",
+          "stars": 7097,
+          "growth_24h": 877
         },
         {
           "title": "context-dot-dev/blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
-          "detail": "4854 stars · JavaScript",
-          "stars": 4854,
-          "growth_24h": 633
-        },
-        {
-          "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
-          "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-          "detail": "3487 stars · Other",
-          "stars": 3487,
-          "growth_24h": 874
+          "detail": "5091 stars · JavaScript",
+          "stars": 5091,
+          "growth_24h": 630
         },
         {
           "title": "LiteLoaderCC/LiteloaderCC",
           "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-          "detail": "3068 stars · JavaScript",
-          "stars": 3068,
-          "growth_24h": 641
-        },
-        {
-          "title": "everettjf/PocketNT",
-          "url": "https://github.com/everettjf/PocketNT",
-          "detail": "2303 stars · C++",
-          "stars": 2303,
-          "growth_24h": 594
-        },
-        {
-          "title": "andrew-babo/gflow4ai",
-          "url": "https://github.com/andrew-babo/gflow4ai",
-          "detail": "2061 stars · TypeScript",
-          "stars": 2061
+          "detail": "3202 stars · JavaScript",
+          "stars": 3202,
+          "growth_24h": 496
         },
         {
           "title": "zhinea/tinydroid",
           "url": "https://github.com/zhinea/tinydroid",
-          "detail": "2052 stars · C",
-          "stars": 2052
+          "detail": "2725 stars · C",
+          "stars": 2725
+        },
+        {
+          "title": "everettjf/PocketNT",
+          "url": "https://github.com/everettjf/PocketNT",
+          "detail": "2664 stars · C++",
+          "stars": 2664,
+          "growth_24h": 803
+        },
+        {
+          "title": "andrew-babo/gflow4ai",
+          "url": "https://github.com/andrew-babo/gflow4ai",
+          "detail": "2092 stars · TypeScript",
+          "stars": 2092
         },
         {
           "title": "rysana-os/ftlc",
           "url": "https://github.com/rysana-os/ftlc",
-          "detail": "2038 stars · C++",
-          "stars": 2038,
-          "growth_24h": 129
+          "detail": "2080 stars · C++",
+          "stars": 2080,
+          "growth_24h": 118
         },
         {
           "title": "canaone-ca/canada-one",
           "url": "https://github.com/canaone-ca/canada-one",
-          "detail": "1956 stars · JavaScript",
-          "stars": 1956,
-          "growth_24h": -4
+          "detail": "1954 stars · JavaScript",
+          "stars": 1954,
+          "growth_24h": -5
         },
         {
-          "title": "brocketdesign/cat-cursor",
-          "url": "https://github.com/brocketdesign/cat-cursor",
-          "detail": "1630 stars · Swift",
-          "stars": 1630
+          "title": "NarYuki/Droidmony",
+          "url": "https://github.com/NarYuki/Droidmony",
+          "detail": "1881 stars · Kotlin",
+          "stars": 1881
+        },
+        {
+          "title": "constantterm/gln",
+          "url": "https://github.com/constantterm/gln",
+          "detail": "1752 stars · Lean",
+          "stars": 1752
         }
       ]
     },
     "news": {
-      "updated": "2026-12-29T20:00:56.343851+00:00",
+      "updated": "2026-12-30T06:37:25.904433+00:00",
       "items": [
         {
           "title": "Unauthorized exfiltration from a testing environment",
           "url": "https://news.ycombinator.com/item?id=51104011",
-          "detail": "1174 points"
+          "detail": "1622 points"
         },
         {
-          "title": "Removing a fraud prevention test from Claude",
-          "url": "https://news.ycombinator.com/item?id=51097445",
-          "detail": "1064 points"
-        },
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51104148",
-          "detail": "727 points"
-        },
-        {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "url": "https://news.ycombinator.com/item?id=51102198",
-          "detail": "612 points"
-        },
-        {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "url": "https://news.ycombinator.com/item?id=51101985",
-          "detail": "553 points"
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://news.ycombinator.com/item?id=51109070",
+          "detail": "970 points"
         },
         {
           "title": "Europe's Electricity, Live",
           "url": "https://news.ycombinator.com/item?id=51106419",
-          "detail": "306 points"
+          "detail": "655 points"
         },
         {
           "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "detail": "306 points"
+          "detail": "496 points"
         },
         {
-          "title": "Times the US military tried to shoot down the planet Venus",
-          "url": "https://news.ycombinator.com/item?id=51101836",
-          "detail": "282 points"
+          "title": "Ask HN: Best short but information dense books?",
+          "url": "https://news.ycombinator.com/item?id=51109767",
+          "detail": "471 points"
         },
         {
-          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-          "url": "https://news.ycombinator.com/item?id=51102377",
-          "detail": "225 points"
+          "title": "Why is everyone making the same game?",
+          "url": "https://news.ycombinator.com/item?id=51110905",
+          "detail": "459 points"
         },
         {
-          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-          "url": "https://news.ycombinator.com/item?id=51104927",
-          "detail": "209 points"
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "url": "https://news.ycombinator.com/item?id=51106581",
+          "detail": "261 points"
         },
         {
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "url": "https://news.ycombinator.com/item?id=51107845",
-          "detail": "203 points"
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://news.ycombinator.com/item?id=51106023",
+          "detail": "256 points"
         },
         {
-          "title": "1700 rave tapes uploaded to the Internet Archive",
-          "url": "https://news.ycombinator.com/item?id=51104263",
-          "detail": "179 points"
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "url": "https://news.ycombinator.com/item?id=51111927",
+          "detail": "229 points"
+        },
+        {
+          "title": "The next wave of software innovation will come from removing layers",
+          "url": "https://news.ycombinator.com/item?id=51105149",
+          "detail": "212 points"
+        },
+        {
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "url": "https://news.ycombinator.com/item?id=51109304",
+          "detail": "211 points"
+        },
+        {
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "url": "https://news.ycombinator.com/item?id=51108394",
+          "detail": "192 points"
         }
       ]
     },
     "models": {
-      "updated": "2026-12-29T20:00:56.411394+00:00",
+      "updated": "2026-12-30T06:37:26.019441+00:00",
       "items": [
         {
           "title": "TelegramMessenger/TinyASR",
@@ -185,19 +184,14 @@
           "detail": "image-text-to-text"
         },
         {
-          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "detail": "image-text-to-text"
-        },
-        {
           "title": "neuphonic/neutts-mini-1",
           "url": "https://huggingface.co/neuphonic/neutts-mini-1",
           "detail": "text-to-speech"
         },
         {
-          "title": "inclusionAI/Ling-3.3-flash",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-          "detail": "image-text-to-text"
+          "title": "sand-ai/MAGI-2",
+          "url": "https://huggingface.co/sand-ai/MAGI-2",
+          "detail": "text-to-video"
         },
         {
           "title": "tencent/Hy4.1-flash",
@@ -205,9 +199,14 @@
           "detail": "image-text-to-text"
         },
         {
-          "title": "sand-ai/MAGI-2",
-          "url": "https://huggingface.co/sand-ai/MAGI-2",
-          "detail": "text-to-video"
+          "title": "inclusionAI/Ling-3.3-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "detail": "image-text-to-text"
+        },
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "detail": "image-text-to-text"
         },
         {
           "title": "Lightricks/LTX-2.5",
@@ -217,67 +216,67 @@
       ]
     },
     "research": {
-      "updated": "2026-12-29T20:00:56.867488+00:00",
+      "updated": "2026-12-30T06:37:26.375728+00:00",
       "items": [
         {
-          "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-          "url": "https://arxiv.org/abs/2612.45391v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+          "url": "https://arxiv.org/abs/2612.47187v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-          "url": "https://arxiv.org/abs/2612.45387v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Toner: Improving Muon and AdamW with Input Geometry",
+          "url": "https://arxiv.org/abs/2612.47176v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-          "url": "https://arxiv.org/abs/2612.45385v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+          "url": "https://arxiv.org/abs/2612.47173v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "url": "https://arxiv.org/abs/2612.45376v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+          "url": "https://arxiv.org/abs/2612.47170v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-          "url": "https://arxiv.org/abs/2612.45373v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+          "url": "https://arxiv.org/abs/2612.47169v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-          "url": "https://arxiv.org/abs/2612.45361v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Poisson Limits of Bernoulli Bandits",
+          "url": "https://arxiv.org/abs/2612.47167v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "A predictive framework for non-stationary change-point detection",
-          "url": "https://arxiv.org/abs/2612.45359v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-          "url": "https://arxiv.org/abs/2612.45357v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+          "url": "https://arxiv.org/abs/2612.47157v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-          "url": "https://arxiv.org/abs/2612.45354v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Trojan Workers in Decentralized LLM Inference",
+          "url": "https://arxiv.org/abs/2612.47153v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
-          "url": "https://arxiv.org/abs/2612.45350v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+          "url": "https://arxiv.org/abs/2612.47148v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-          "url": "https://arxiv.org/abs/2612.45349v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+          "url": "https://arxiv.org/abs/2612.47147v1",
+          "detail": "arXiv preprint · 2026-12-29"
         },
         {
-          "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-          "url": "https://arxiv.org/abs/2612.45343v1",
-          "detail": "arXiv preprint · 2026-12-28"
+          "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+          "url": "https://arxiv.org/abs/2612.47137v1",
+          "detail": "arXiv preprint · 2026-12-29"
         }
       ]
     },
@@ -352,66 +351,66 @@
       ]
     },
     "agents": {
-      "updated": "2026-12-29T20:00:57.424142+00:00",
+      "updated": "2026-12-30T06:37:26.995790+00:00",
       "items": [
         {
-          "title": "ahmadabba30/zolal",
-          "url": "https://github.com/ahmadabba30/zolal",
+          "title": "soheiltaherpoor/ctocopilot",
+          "url": "https://github.com/soheiltaherpoor/ctocopilot",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "cumalibilgic/cinematic-3d-video",
-          "url": "https://github.com/cumalibilgic/cinematic-3d-video",
-          "detail": "38 stars · Agent Skills topic"
+          "title": "finolabs/vibebiz",
+          "url": "https://github.com/finolabs/vibebiz",
+          "detail": "5 stars · Agent Skills topic"
         },
         {
-          "title": "NatwarUpadhyay/azure-ecosphere",
-          "url": "https://github.com/NatwarUpadhyay/azure-ecosphere",
+          "title": "jaylooloomi/open-taste-for-agents",
+          "url": "https://github.com/jaylooloomi/open-taste-for-agents",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "mumo-chat/mumo-antigravity",
-          "url": "https://github.com/mumo-chat/mumo-antigravity",
-          "detail": "4 stars · Agent Skills topic"
-        },
-        {
-          "title": "Houchen181/bond",
-          "url": "https://github.com/Houchen181/bond",
+          "title": "soheiltaherpoor/dataarchitect",
+          "url": "https://github.com/soheiltaherpoor/dataarchitect",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "marvikonvic/MB-Security-Audit-Skill",
-          "url": "https://github.com/marvikonvic/MB-Security-Audit-Skill",
+          "title": "mdhUser/exo-brain",
+          "url": "https://github.com/mdhUser/exo-brain",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "paperclipai/paperclip",
-          "url": "https://github.com/paperclipai/paperclip",
-          "detail": "125214 stars · Agent Skills topic"
+          "title": "zyandapadap39-dot/RenderLitev",
+          "url": "https://github.com/zyandapadap39-dot/RenderLitev",
+          "detail": "2 stars · Agent Skills topic"
         },
         {
-          "title": "mauricloudz/harness-grill",
-          "url": "https://github.com/mauricloudz/harness-grill",
+          "title": "keokeo/clean-directory-kit",
+          "url": "https://github.com/keokeo/clean-directory-kit",
+          "detail": "9 stars · Agent Skills topic"
+        },
+        {
+          "title": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "detail": "516068 stars · Agent Skills topic"
+        },
+        {
+          "title": "elpeakyblinder/seo-skill",
+          "url": "https://github.com/elpeakyblinder/seo-skill",
+          "detail": "1 stars · Agent Skills topic"
+        },
+        {
+          "title": "polystartup/dispand",
+          "url": "https://github.com/polystartup/dispand",
+          "detail": "1 stars · Agent Skills topic"
+        },
+        {
+          "title": "soheiltaherpoor/apistudio",
+          "url": "https://github.com/soheiltaherpoor/apistudio",
           "detail": "0 stars · Agent Skills topic"
         },
         {
-          "title": "Sophon-LLC/agent-plugins",
-          "url": "https://github.com/Sophon-LLC/agent-plugins",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "Sophon-LLC/cue-office-antigravity",
-          "url": "https://github.com/Sophon-LLC/cue-office-antigravity",
-          "detail": "0 stars · Agent Skills topic"
-        },
-        {
-          "title": "reylosql/database-deslop",
-          "url": "https://github.com/reylosql/database-deslop",
-          "detail": "18 stars · Agent Skills topic"
-        },
-        {
-          "title": "Sophon-LLC/sophon-mcp",
-          "url": "https://github.com/Sophon-LLC/sophon-mcp",
+          "title": "thegoodguysla/agent-skills",
+          "url": "https://github.com/thegoodguysla/agent-skills",
           "detail": "0 stars · Agent Skills topic"
         }
       ]
@@ -1634,6 +1633,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 8023
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 8130
       }
     ],
     "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": [
@@ -1700,6 +1703,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 11886
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 12394
       }
     ],
     "https://github.com/adaptyteam/paywall-expert": [
@@ -1748,6 +1755,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 6738
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 7097
       }
     ],
     "https://github.com/context-dot-dev/blood-browser": [
@@ -1786,6 +1797,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 4854
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 5091
       }
     ],
     "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": [
@@ -1924,6 +1939,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 2038
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 2080
       }
     ],
     "https://github.com/superdesk-one/superdesk": [
@@ -1944,6 +1963,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 3068
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 3202
       }
     ],
     "https://github.com/canaone-ca/canada-one": [
@@ -1958,6 +1981,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 1956
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 1954
       }
     ],
     "https://github.com/everettjf/PocketNT": [
@@ -1972,6 +1999,10 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 2303
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 2664
       }
     ],
     "https://github.com/brocketdesign/cat-cursor": [
@@ -1994,12 +2025,32 @@
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 2061
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 2092
       }
     ],
     "https://github.com/zhinea/tinydroid": [
       {
         "at": "2026-12-29T20:00:33.953814+00:00",
         "stars": 2052
+      },
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 2725
+      }
+    ],
+    "https://github.com/NarYuki/Droidmony": [
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 1881
+      }
+    ],
+    "https://github.com/constantterm/gln": [
+      {
+        "at": "2026-12-30T06:37:25.261904+00:00",
+        "stars": 1752
       }
     ]
   }
